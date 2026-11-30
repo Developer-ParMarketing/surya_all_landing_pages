@@ -175,13 +175,13 @@
                             <input type="number" name="age" placeholder="Age" min="18" max="55" inputmode="numeric"
                                 required />
                         </div>
-                        <!-- <div class="field">
+                        <div class="field">
                             <select name="location" required>
-                                <option value="" disabled selected>Preferred hospital location (Mumbai)</option>
+                                <option value="" disabled selected>Preferred Location *</option>
                                 <option>Santacruz</option>
                                 <option>Chembur</option>
                             </select>
-                        </div> -->
+                        </div>
                         <label class="consent"
                             style="display:flex;gap:8px;align-items:flex-start;font-size:12px;line-height:1.5;color:inherit;text-align:left;margin:4px 0 12px;cursor:pointer;">
                             <input type="checkbox" name="consent" value="yes" required
@@ -226,7 +226,7 @@
                             d="M12 21s-7-4.35-9.33-9.4C1.1 8.1 3 4.5 6.5 4.5 8.7 4.5 10 6 12 8c2-2 3.3-3.5 5.5-3.5 3.5 0 5.4 3.6 3.83 7.1C19 16.65 12 21 12 21z" />
                     </svg></span>
                 <span class="stat__content"><span class="stat__num" style="font-size:1.2rem;line-height:1.25;">Santacruz
-                    </span><span class="stat__lbl">Mumbai
+                        &amp; Chembur</span><span class="stat__lbl">Mumbai
                         Hospital Centres</span></span>
             </div>
             <div class="stat">
@@ -621,8 +621,6 @@
 
             <div
                 style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:20px;">
-
-                <!-- Doctor 1 -->
                 <article
                     style="position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:26px 24px 24px;display:flex;flex-direction:column;gap:18px;">
                     <span aria-hidden="true"
@@ -690,8 +688,6 @@
                         </div>
                     </div>
                 </article>
-
-                <!-- Doctor 2 -->
                 <article
                     style="position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:26px 24px 24px;display:flex;flex-direction:column;gap:18px;">
                     <span aria-hidden="true"
@@ -758,7 +754,6 @@
                         </div>
                     </div>
                 </article>
-
             </div>
 
             <a href="#lead-form" class="btn btn--primary js-scroll" style="margin-top:28px;">Request a Consultation</a>
@@ -891,8 +886,12 @@
                     <strong>Santacruz Centre:</strong> Surya Fertility Clinics, 1st Floor, Blossom Building, Swami
                     Vivekanand Road, Opposite Tribhovandas Zaveri Showroom, Railway Colony, Santacruz (West), Mumbai,
                     Maharashtra – 400054<br>
-                    <!-- <strong>Chembur Centre:</strong> [Insert full address]<br> -->
+                    <strong>Chembur Centre:</strong> Surya Hospitals, Shrikant Chambers-II, Beside R.K. Studio,
+                    Chembur, Mumbai, Maharashtra – 400071 | Phone: <a href="tel:+918828828100">+91 8828828100</a> |
+                    Emergency: <a href="tel:+912235223000">022 3522 3000</a><br>
                     <strong>Helpline:</strong> <a href="tel:+918828828100">+91 8828828100</a><br>
+                    <strong>Grievance Officer:</strong> Ms. Aishwarya Tawde | <a
+                        href="mailto:grievance.redressal@suryahospitals.com">grievance.redressal@suryahospitals.com</a><br>
                     <!-- <strong>Clinical Establishment / ART Clinic Reg. No.:</strong> [Insert Registration Numbers]<br>
                     <strong>Accreditation:</strong> [Insert NABH/NABL status if applicable] -->
                 </p>
@@ -946,42 +945,6 @@
     <script src="js/script.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script>
-        const swiper = new Swiper(".testimonialSwiper", {
-            loop: true,
-            spaceBetween: 30,
-            autoplay: {
-                delay: 5000,
-                disableOnInteraction: false,
-            },
-            pagination: {
-                el: ".swiper-pagination",
-                clickable: true,
-            },
-            navigation: {
-                nextEl: ".swiper-button-next",
-                prevEl: ".swiper-button-prev",
-            },
-            breakpoints: {
-                0: {
-                    slidesPerView: 1
-                },
-                768: {
-                    slidesPerView: 1
-                },
-                1200: {
-                    slidesPerView: 1
-                },
-            },
-            on: {
-                init: function () {
-                    refreshReadMoreButtons();
-                },
-                slideChangeTransitionEnd: function () {
-                    refreshReadMoreButtons();
-                },
-            },
-        });
-
         const whySwiper = new Swiper(".whySwiper", {
             loop: true,
             effect: "fade",
