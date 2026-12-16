@@ -2636,3 +2636,874 @@ svg {
 .faq__side .h2 {
     margin-bottom: 0;
 }
+
+/* ============================================================
+   v6 UPGRADES
+   ============================================================ */
+
+/* ---------- Hero photo (clean crop, no baked-in shapes) ---------- */
+.hero .arch img {
+    object-position: 45% 18%;
+}
+
+/* ---------- Stats strip with icons ---------- */
+.ribbon__item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    text-align: left;
+    padding: 24px 18px;
+}
+
+.ribbon__ico {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 14px;
+    background: var(--pink-soft);
+    color: var(--pink);
+}
+
+.ribbon__ico svg {
+    width: 24px;
+    height: 24px;
+}
+
+.ribbon__txt {
+    display: grid;
+    line-height: 1.25;
+}
+
+.ribbon__num {
+    font-size: clamp(1.2rem, 1.9vw, 1.6rem);
+}
+
+/* ---------- About: one framed photo ---------- */
+.about__media {
+    padding: 0 0 24px 24px;
+}
+
+.framed {
+    position: relative;
+    margin: 0;
+}
+
+.framed::before {
+    content: "";
+    position: absolute;
+    inset: 24px 24px -24px -24px;
+    border-radius: var(--r-lg);
+    background: var(--pink-soft);
+    border: 1.5px solid var(--pink-tint);
+    z-index: 0;
+}
+
+.framed img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    aspect-ratio: 4 / 3.3;
+    object-fit: cover;
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-lg);
+}
+
+/* ---------- Care journey: numbered stage timeline + one panel ---------- */
+.stages {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 36px;
+    align-items: start;
+}
+
+.stages .tabs__list {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 0;
+    margin: 0;
+}
+
+.stages .tabs__list::before {
+    content: "";
+    position: absolute;
+    left: 24px;
+    top: 28px;
+    bottom: 28px;
+    width: 2px;
+    background: var(--pink-tint);
+}
+
+.stages .tabs__btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 14px 12px 0;
+    background: transparent;
+    border: 0;
+    border-radius: 14px;
+    box-shadow: none;
+    transform: none;
+    text-align: left;
+}
+
+.stages .tabs__btn:hover {
+    transform: none;
+}
+
+.stages .tabs__btn:hover .tabs__name {
+    color: var(--pink);
+}
+
+.tabs__num {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid var(--pink-tint);
+    color: var(--muted);
+    font-weight: 900;
+    font-size: 1.05rem;
+    transition: background-color .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.stages .tabs__name {
+    font-size: 1.08rem;
+    color: var(--muted);
+    transition: color .25s ease;
+}
+
+.stages .tabs__btn.is-active {
+    background: transparent;
+    box-shadow: none;
+}
+
+.stages .tabs__btn.is-active .tabs__num {
+    background: var(--pink);
+    border-color: var(--pink);
+    color: #fff;
+    box-shadow: 0 0 0 6px var(--pink-soft), var(--shadow-pink);
+}
+
+.stages .tabs__btn.is-active .tabs__name {
+    color: var(--ink);
+}
+
+.stages__card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    padding: 32px 34px 18px;
+    box-shadow: var(--shadow-lg);
+    min-height: 280px;
+}
+
+.stages__card .tabs__intro {
+    margin-bottom: 14px;
+}
+
+.stages__card .cards,
+.stages__card .cards--4 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 32px;
+}
+
+.stages__card .card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+}
+
+.stages__card .card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.stages__card .card::after {
+    display: none;
+}
+
+.stages__card .card__ico {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    margin: 0;
+    border-radius: 50%;
+}
+
+.stages__card .card:hover .card__ico {
+    transform: none;
+    background: var(--pink-tint);
+}
+
+.stages__card .card h3 {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.45;
+}
+
+/* ---------- Doctor cards ---------- */
+.doc {
+    position: relative;
+    text-align: left;
+    padding: 30px 26px 28px;
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    background: #fff;
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+
+.doc::before {
+    content: "";
+    position: absolute;
+    right: -46px;
+    top: -46px;
+    width: 140px;
+    height: 140px;
+    margin: 0;
+    border-radius: 50%;
+    background: var(--pink-soft);
+    opacity: 1;
+    transition: transform .4s ease;
+}
+
+.doc::after {
+    content: "";
+    position: absolute;
+    left: 26px;
+    bottom: 0;
+    width: 40px;
+    height: 4px;
+    border-radius: 4px 4px 0 0;
+    background: var(--pink);
+    transition: width .35s ease;
+}
+
+.doc:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+    border-color: var(--pink-tint);
+}
+
+.doc:hover::before {
+    transform: scale(1.25);
+}
+
+.doc:hover::after {
+    width: calc(100% - 52px);
+}
+
+.doc__av {
+    position: relative;
+    z-index: 1;
+    width: 72px;
+    height: 72px;
+    margin: 0 0 20px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--pink);
+    color: #fff;
+    font-size: 1.35rem;
+    box-shadow: 0 0 0 5px #fff, 0 0 0 7px var(--pink-tint);
+}
+
+.doc h3 {
+    position: relative;
+    font-size: 1.12rem;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.doc__role {
+    position: relative;
+    font-size: .9rem;
+    line-height: 1.55;
+    color: var(--muted);
+}
+
+/* ---------- Spacing: even rhythm between sections ---------- */
+.sec {
+    padding: 72px 0;
+}
+
+.about {
+    padding-top: 80px;
+}
+
+.journey {
+    padding-top: 72px;
+    padding-bottom: 80px;
+}
+
+.doctors {
+    padding-top: 64px;
+    padding-bottom: 56px;
+}
+
+.facilities {
+    padding-top: 64px;
+}
+
+.faq {
+    padding-top: 24px;
+}
+
+/* ---------- Responsive for the upgrades ---------- */
+@media (max-width: 992px) {
+    .stages {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .stages .tabs__list {
+        flex-direction: row;
+        gap: 10px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .stages .tabs__list::-webkit-scrollbar {
+        display: none;
+    }
+
+    .stages .tabs__list::before {
+        display: none;
+    }
+
+    .stages .tabs__btn {
+        flex: 1 0 auto;
+        padding: 8px 16px 8px 8px;
+        border: 1.5px solid var(--line);
+        border-radius: 999px;
+        background: #fff;
+    }
+
+    .stages .tabs__btn.is-active {
+        border-color: var(--pink);
+        background: var(--pink-soft);
+    }
+
+    .tabs__num {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        font-size: .95rem;
+    }
+
+    .stages .tabs__btn.is-active .tabs__num {
+        box-shadow: none;
+    }
+
+    .stages .tabs__name {
+        font-size: .98rem;
+        white-space: nowrap;
+    }
+
+    .ribbon__item {
+        justify-content: flex-start;
+    }
+
+    .sec {
+        padding: 56px 0;
+    }
+
+    .about {
+        padding-top: 64px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero .arch img {
+        object-position: 45% 22%;
+    }
+
+    .stages .tabs__list {
+        flex-direction: column;
+    }
+
+    .stages .tabs__btn {
+        border-radius: 16px;
+    }
+
+    .stages__card {
+        padding: 22px 20px 10px;
+    }
+
+    .stages__card .cards,
+    .stages__card .cards--4 {
+        grid-template-columns: 1fr;
+    }
+
+    .stages__card .card {
+        display: flex;
+        grid-template-columns: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero .arch img {
+        object-position: 40% 10%;
+    }
+
+    .about__media {
+        padding: 0 0 16px 16px;
+    }
+
+    .framed::before {
+        inset: 16px 16px -16px -16px;
+    }
+
+    .ribbon__item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 18px 16px;
+    }
+
+    .ribbon__ico {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+    }
+
+    .sec {
+        padding: 48px 0;
+    }
+}
+
+/* ============================================================
+   v7 HERO — large photo with floating facts, form bar below
+   ============================================================ */
+.hero {
+    position: relative;
+    padding: 56px 0 0;
+    background: linear-gradient(180deg, #fff6f9 0%, #fffafb 70%, #fff 100%);
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero__glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(70px);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.hero__glow--pink {
+    width: 520px;
+    height: 520px;
+    right: 4%;
+    top: -120px;
+    background: rgba(237, 59, 110, .22);
+}
+
+.hero__glow--blue {
+    width: 420px;
+    height: 420px;
+    right: 30%;
+    top: 260px;
+    background: rgba(0, 163, 212, .16);
+}
+
+.hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+    grid-template-areas: none;
+    gap: 56px;
+    align-items: center;
+}
+
+.hero__text,
+.hero__visual {
+    grid-area: auto;
+}
+
+.hero__title {
+    font-size: clamp(2.3rem, 4vw, 3.6rem);
+    line-height: 1.07;
+    letter-spacing: -.025em;
+    margin-bottom: 22px;
+}
+
+.hero__sub {
+    font-size: 1.15rem;
+    max-width: 46ch;
+    margin-bottom: 26px;
+}
+
+.hero__points {
+    display: grid;
+    gap: 14px;
+}
+
+.hero__points li {
+    position: relative;
+    display: block;
+    padding: 0 0 0 36px;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.45;
+}
+
+.hero__points li:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.hero__points li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--pink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 14px no-repeat;
+    box-shadow: 0 6px 14px -6px rgba(237, 59, 110, .7);
+}
+
+/* ---------- Photo ---------- */
+.hero__visual {
+    position: relative;
+    padding: 10px 30px 0 30px;
+}
+
+.hero__photo {
+    position: relative;
+    aspect-ratio: 4 / 4.6;
+    border-radius: 36px;
+    overflow: hidden;
+    background: var(--pink-soft);
+    box-shadow: 0 40px 80px -36px rgba(201, 45, 89, .45);
+}
+
+/* the source photo has a soft fade at the bottom and left; zoom into the mother and baby */
+.hero__photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.62);
+    transform-origin: 74% 0;
+}
+
+/* soft pink wash at the bottom so the photo blends into the page */
+.hero__photo::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 30%;
+    background: linear-gradient(180deg, rgba(237, 59, 110, 0) 0%, rgba(237, 59, 110, .18) 100%);
+}
+
+/* ---------- Floating facts (frosted glass) ---------- */
+.chip {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px 12px 12px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, .82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, .9);
+    box-shadow: 0 20px 40px -18px rgba(44, 44, 43, .35);
+    animation: chipFloat 6s ease-in-out infinite;
+}
+
+.chip__ico {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 12px;
+    background: var(--pink);
+    color: #fff;
+}
+
+.chip__ico--blue {
+    background: var(--blue);
+}
+
+.chip__ico svg {
+    width: 22px;
+    height: 22px;
+}
+
+.chip__txt {
+    display: grid;
+    font-size: .82rem;
+    color: var(--muted);
+    line-height: 1.3;
+}
+
+.chip__txt strong {
+    font-size: 1rem;
+    font-weight: 900;
+    color: var(--ink);
+}
+
+.chip--nicu {
+    left: 0;
+    top: 16%;
+}
+
+.chip--nabh {
+    right: 0;
+    top: 46%;
+    animation-delay: -2s;
+}
+
+.chip--er {
+    left: 8%;
+    bottom: 64px;
+    animation-delay: -4s;
+}
+
+@keyframes chipFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+/* ---------- Form bar ---------- */
+.formbar {
+    position: relative;
+    z-index: 3;
+    margin-top: -44px;
+    padding-bottom: 8px;
+}
+
+.formbar .formcard {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 28px;
+    align-items: center;
+    padding: 26px 28px;
+    border-radius: 26px;
+    background: #fff;
+    border: 1px solid var(--line);
+    box-shadow: 0 40px 80px -40px rgba(44, 44, 43, .45);
+    overflow: visible;
+}
+
+.formbar .formcard::before {
+    display: none;
+}
+
+.formcard__head .formcard__title {
+    font-size: 1.25rem;
+    line-height: 1.25;
+    margin-bottom: 6px;
+}
+
+.formcard__head .formcard__sub {
+    font-size: .9rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.formbar .formcard__form {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+    gap: 14px;
+    align-items: start;
+}
+
+.formbar .field input,
+.formbar .field select {
+    height: 50px;
+    background: #fbf7f8;
+}
+
+.formcard__btn {
+    margin-top: 25px !important;
+    height: 50px;
+    padding: 0 26px;
+    white-space: nowrap;
+}
+
+.formcard__btn svg {
+    display: none;
+}
+
+/* the section after the hero */
+.about {
+    padding-top: 88px;
+}
+
+/* ---------- Hero responsive ---------- */
+@media (max-width: 1200px) {
+    .hero__grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+        grid-template-areas: none;
+        gap: 36px;
+    }
+
+    .formbar .formcard {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .formbar .formcard__form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .formcard__btn {
+        grid-column: 1 / -1;
+        margin-top: 4px !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .hero {
+        padding-top: 36px;
+    }
+
+    .hero__grid {
+        grid-template-columns: 1fr;
+        grid-template-areas: none;
+        gap: 32px;
+    }
+
+    .hero__visual {
+        max-width: 560px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .hero__photo {
+        aspect-ratio: 4 / 3.6;
+    }
+
+    .formbar {
+        margin-top: -32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero__grid {
+        grid-template-areas: none;
+    }
+
+    .formbar .formcard__form {
+        grid-template-columns: 1fr;
+    }
+
+    .formbar .formcard {
+        padding: 22px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero__visual {
+        padding: 0 8px;
+    }
+
+    .hero__photo {
+        aspect-ratio: 4 / 4.2;
+        border-radius: 28px;
+    }
+
+    .chip {
+        padding: 8px 12px 8px 8px;
+        gap: 8px;
+        border-radius: 14px;
+    }
+
+    .chip__ico {
+        width: 34px;
+        height: 34px;
+        min-width: 34px;
+        border-radius: 10px;
+    }
+
+    .chip__ico svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .chip__txt strong {
+        font-size: .9rem;
+    }
+
+    .chip__txt {
+        font-size: .74rem;
+    }
+
+    .chip--nicu {
+        left: -4px;
+        top: 10%;
+    }
+
+    .chip--nabh {
+        right: -4px;
+        top: 44%;
+    }
+
+    .chip--er {
+        left: 4px;
+        bottom: 48px;
+    }
+
+    .hero__glow--pink {
+        width: 320px;
+        height: 320px;
+    }
+
+    .hero__glow--blue {
+        width: 260px;
+        height: 260px;
+        right: 0;
+        top: 520px;
+    }
+}
+
+/* keep the form bar clear of the text column; it only overlaps the photo */
+.hero__text {
+    padding-bottom: 76px;
+}
+
+.hero__title {
+    font-size: clamp(2.2rem, 3.5vw, 3.25rem);
+}
+
+@media (max-width: 992px) {
+    .hero__text {
+        padding-bottom: 0;
+    }
+}

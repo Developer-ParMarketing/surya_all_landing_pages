@@ -41,14 +41,13 @@
 
     <main>
 
-        <!-- ================= SECTION 1: HERO + FORM ================= -->
+        <!-- ================= SECTION 1: HERO, WITH THE FORM ================= -->
         <section class="hero">
-            <div class="hero__pattern" aria-hidden="true"></div>
+            <div class="hero__glow hero__glow--pink" aria-hidden="true"></div>
+            <div class="hero__glow hero__glow--blue" aria-hidden="true"></div>
 
             <div class="wrap hero__grid">
-
-                <div class="hero__text reveal">
-
+                <div class="hero__text">
                     <h1 class="hero__title">
                         Maternity Care in Jaipur,
                         <span>From Your First Check-up to Your Baby's First Cuddle</span>
@@ -59,47 +58,56 @@
                     </p>
 
                     <ul class="hero__points">
-                        <li>
-                            <span class="hero__ico"><img src="assets/pregnant.png" alt="" /></span>
-                            Pregnancy check-ups with obstetricians and gynaecologists
-                        </li>
-                        <li>
-                            <span class="hero__ico"><img src="assets/hospital-bed.png" alt="" /></span>
-                            Closer monitoring for high-risk pregnancies
-                        </li>
-                        <li>
-                            <span class="hero__ico"><img src="assets/baby-boy.png" alt="" /></span>
-                            Delivery and newborn care, with a Level III NICU close at hand
-                        </li>
+                        <li>Pregnancy check-ups with obstetricians and gynaecologists</li>
+                        <li>Closer monitoring for high-risk pregnancies</li>
+                        <li>Delivery and newborn care, with a Level III NICU close at hand</li>
                     </ul>
                 </div>
 
-                <div class="hero__media reveal" data-delay="1">
-                    <div class="arch">
-                        <picture>
-                            <source media="(max-width: 576px)" srcset="assets/mobile-banner-blank.jpg" />
-                            <img src="assets/mother-baby-banner.jpg" alt="Mother holding her newborn baby" />
-                        </picture>
+                <div class="hero__visual">
+                    <div class="hero__photo">
+                        <!-- IMAGE (placeholder): replace with the client's photo -->
+                        <img src="assets/mobile-banner-blank.jpg" alt="Mother holding her newborn baby" />
                     </div>
-                    <div class="float-card float-card--a">
-                        <span class="float-card__big">Level III</span>
-                        <span class="float-card__sm">NICU, 42 beds</span>
+
+                    <div class="chip chip--nicu">
+                        <span class="chip__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.9">
+                                <path d="M12 3l8 4v5c0 4.4-3.4 7.7-8 9-4.6-1.3-8-4.6-8-9V7l8-4z" />
+                                <path d="M12 9v6M9 12h6" />
+                            </svg></span>
+                        <span class="chip__txt"><strong>Level III NICU</strong>42 beds</span>
                     </div>
-                    <div class="float-card float-card--b">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="9" r="5" />
-                            <path d="M9 13.5 8 21l4-2 4 2-1-7.5" />
-                        </svg>
-                        <span>NABH accredited</span>
+
+                    <div class="chip chip--nabh">
+                        <span class="chip__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.9">
+                                <circle cx="12" cy="9" r="5" />
+                                <path d="M9 13.5 8 21l4-2 4 2-1-7.5" />
+                            </svg></span>
+                        <span class="chip__txt"><strong>NABH</strong>accredited</span>
+                    </div>
+
+                    <div class="chip chip--er">
+                        <span class="chip__ico chip__ico--blue"><svg viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.9">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 7v5l3 2" />
+                            </svg></span>
+                        <span class="chip__txt"><strong>Emergency</strong>services available</span>
                     </div>
                 </div>
+            </div>
 
-                <!-- The only form on the page. Every "Request a Consultation" button brings you here. -->
-                <div class="hero__form reveal" data-delay="2" id="consult">
+            <!-- The form: one wide bar across the bottom of the hero -->
+            <div class="wrap">
+                <div class="formbar" id="consult">
                     <div class="formcard" id="formCard">
-                        <h2 class="formcard__title">Have a question about your pregnancy?</h2>
-                        <p class="formcard__sub">Leave your details and our maternity team in Jaipur will call you
-                            back.</p>
+                        <div class="formcard__head">
+                            <h2 class="formcard__title">Have a question about your pregnancy?</h2>
+                            <p class="formcard__sub">Leave your details and our maternity team in Jaipur will call
+                                you back.</p>
+                        </div>
 
                         <form id="leadForm" class="formcard__form" method="post" action="process.php" novalidate>
                             <input type="hidden" name="location" value="Jaipur" />
@@ -107,23 +115,22 @@
 
                             <label class="field">
                                 <span class="field__label">Your name</span>
-                                <input type="text" name="name" autocomplete="name" placeholder="Enter your name"
-                                    required />
-                                <span class="field__err">Please enter your name</span>
+                                <input type="text" name="name" autocomplete="name" placeholder="Enter name" required />
+                                <span class="field__err">Enter your name</span>
                             </label>
 
                             <label class="field">
                                 <span class="field__label">Mobile number</span>
                                 <input type="tel" name="phone" inputmode="numeric" autocomplete="tel"
-                                    placeholder="10-digit mobile number" pattern="[6-9][0-9]{9}" required />
-                                <span class="field__err">Please enter a valid 10-digit mobile number</span>
+                                    placeholder="10-digit mobile" pattern="[6-9][0-9]{9}" required />
+                                <span class="field__err">Enter a 10-digit mobile number</span>
                             </label>
 
                             <label class="field">
                                 <span class="field__label">Email address</span>
-                                <input type="email" name="email" autocomplete="email" placeholder="you@example.com"
+                                <input type="email" name="email" autocomplete="email" placeholder="Enter email"
                                     required />
-                                <span class="field__err">Please enter a valid email</span>
+                                <span class="field__err">Enter a valid email</span>
                             </label>
 
                             <label class="field">
@@ -131,38 +138,14 @@
                                 <select name="edd" id="edd" required>
                                     <option value="">Select month</option>
                                 </select>
-                                <span class="field__err">Please select a month</span>
+                                <span class="field__err">Select a month</span>
                             </label>
 
-                            <button type="submit" name="en" class="btn btn--pink btn--block">
-                                Request a Consultation
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                                    <path d="M5 12h14M13 6l6 6-6 6" />
-                                </svg>
-                            </button>
+                            <button type="submit" name="en" class="btn btn--pink formcard__btn">Request a
+                                Consultation</button>
                         </form>
                     </div>
                 </div>
-            </div>
-        </section>
-
-        <!-- ================= TRUST RIBBON ================= -->
-        <section class="ribbon wrap reveal" aria-label="At a glance">
-            <div class="ribbon__item">
-                <span class="ribbon__num">Level III</span>
-                <span class="ribbon__lbl">NICU</span>
-            </div>
-            <div class="ribbon__item">
-                <span class="ribbon__num"><span class="count" data-to="42">42</span></span>
-                <span class="ribbon__lbl">NICU beds</span>
-            </div>
-            <div class="ribbon__item">
-                <span class="ribbon__num">NABH</span>
-                <span class="ribbon__lbl">Accredited</span>
-            </div>
-            <div class="ribbon__item">
-                <span class="ribbon__num">Emergency</span>
-                <span class="ribbon__lbl">Services available</span>
             </div>
         </section>
 
@@ -170,13 +153,11 @@
         <section class="sec about" id="about">
             <div class="wrap about__grid">
                 <div class="about__media reveal">
-                    <div class="about__main">
+                    <figure class="framed">
+                        <!-- IMAGE (placeholder) -->
                         <img src="assets/website_banner_4.jpg" alt="Couple discussing pregnancy care with a doctor"
                             loading="lazy" />
-                    </div>
-                    <div class="about__arch">
-                        <img src="assets/website_banner_images_5.jpg" alt="Maternity care team" loading="lazy" />
-                    </div>
+                    </figure>
                 </div>
 
                 <div class="about__copy reveal" data-delay="1">
@@ -199,84 +180,90 @@
                     <h2 class="h2">Your Pregnancy Care Journey at Surya Hospitals</h2>
                 </div>
 
-                <div class="tabs reveal" data-delay="1">
+                <div class="tabs stages reveal" data-delay="1">
                     <div class="tabs__list" role="tablist" aria-label="Pregnancy stages">
                         <button class="tabs__btn is-active" role="tab" aria-selected="true" aria-controls="tab-1"
                             id="tabbtn-1">
-                            <span class="tabs__step">Stage 1</span>
+                            <span class="tabs__num">1</span>
                             <span class="tabs__name">While You're Expecting</span>
                         </button>
                         <button class="tabs__btn" role="tab" aria-selected="false" aria-controls="tab-2" id="tabbtn-2"
                             tabindex="-1">
-                            <span class="tabs__step">Stage 2</span>
+                            <span class="tabs__num">2</span>
                             <span class="tabs__name">When It's Time to Deliver</span>
                         </button>
                         <button class="tabs__btn" role="tab" aria-selected="false" aria-controls="tab-3" id="tabbtn-3"
                             tabindex="-1">
-                            <span class="tabs__step">Stage 3</span>
+                            <span class="tabs__num">3</span>
                             <span class="tabs__name">After Your Baby Arrives</span>
                         </button>
-                        <span class="tabs__bar" aria-hidden="true"><span class="tabs__fill"></span></span>
+
                     </div>
 
-                    <div class="tabs__panel is-active" role="tabpanel" id="tab-1" aria-labelledby="tabbtn-1">
-                        <p class="tabs__intro">Regular antenatal care lets your doctor follow your health and your
-                            baby's
-                            growth through each trimester. Your pregnancy care at our Jaipur hospital can include:</p>
-                        <div class="cards">
-                            <div class="card"><span class="card__ico"><img src="assets/Antenatal_care.png"
-                                        alt="" /></span>
-                                <h3>Pregnancy check-ups with an obstetrician</h3>
-                            </div>
-                            <div class="card"><span class="card__ico"><img src="assets/High_risk_pregnancy_care.png"
-                                        alt="" /></span>
-                                <h3>Fetal medicine assessments, when your doctor advises them</h3>
-                            </div>
-                            <div class="card"><span class="card__ico"><img src="assets/pregnant.png" alt="" /></span>
-                                <h3>Prenatal yoga, physiotherapy and diet counselling</h3>
+                    <div class="stages__card">
+                        <div class="tabs__panel is-active" role="tabpanel" id="tab-1" aria-labelledby="tabbtn-1">
+                            <p class="tabs__intro">Regular antenatal care lets your doctor follow your health and your
+                                baby's
+                                growth through each trimester. Your pregnancy care at our Jaipur hospital can include:
+                            </p>
+                            <div class="cards">
+                                <div class="card"><span class="card__ico"><img src="assets/Antenatal_care.png"
+                                            alt="" /></span>
+                                    <h3>Pregnancy check-ups with an obstetrician</h3>
+                                </div>
+                                <div class="card"><span class="card__ico"><img src="assets/High_risk_pregnancy_care.png"
+                                            alt="" /></span>
+                                    <h3>Fetal medicine assessments, when your doctor advises them</h3>
+                                </div>
+                                <div class="card"><span class="card__ico"><img src="assets/pregnant.png"
+                                            alt="" /></span>
+                                    <h3>Prenatal yoga, physiotherapy and diet counselling</h3>
+                                </div>
                             </div>
                         </div>
-                    </div>
 
-                    <div class="tabs__panel" role="tabpanel" id="tab-2" aria-labelledby="tabbtn-2" hidden>
-                        <p class="tabs__intro">As your due date gets closer, your obstetrician will talk you through the
-                            delivery options that suit your health and your pregnancy:</p>
-                        <div class="cards cards--4">
-                            <div class="card"><span class="card__ico"><img src="assets/icons.png" alt="" /></span>
-                                <h3>Normal delivery</h3>
-                            </div>
-                            <div class="card"><span class="card__ico"><img src="assets/Caesarean_delivery.png"
-                                        alt="" /></span>
-                                <h3>Caesarean section (C-section)</h3>
-                            </div>
-                            <div class="card"><span class="card__ico"><img src="assets/Normal_delivery.png"
-                                        alt="" /></span>
-                                <h3>Vaginal birth after caesarean (VBAC)</h3>
-                            </div>
-                            <div class="card"><span class="card__ico"><img src="assets/Painless_delivery.png"
-                                        alt="" /></span>
-                                <h3>Labour pain management, including epidural analgesia</h3>
+                        <div class="tabs__panel" role="tabpanel" id="tab-2" aria-labelledby="tabbtn-2" hidden>
+                            <p class="tabs__intro">As your due date gets closer, your obstetrician will talk you through
+                                the
+                                delivery options that suit your health and your pregnancy:</p>
+                            <div class="cards cards--4">
+                                <div class="card"><span class="card__ico"><img src="assets/icons.png" alt="" /></span>
+                                    <h3>Normal delivery</h3>
+                                </div>
+                                <div class="card"><span class="card__ico"><img src="assets/Caesarean_delivery.png"
+                                            alt="" /></span>
+                                    <h3>Caesarean section (C-section)</h3>
+                                </div>
+                                <div class="card"><span class="card__ico"><img src="assets/Normal_delivery.png"
+                                            alt="" /></span>
+                                    <h3>Vaginal birth after caesarean (VBAC)</h3>
+                                </div>
+                                <div class="card"><span class="card__ico"><img src="assets/Painless_delivery.png"
+                                            alt="" /></span>
+                                    <h3>Labour pain management, including epidural analgesia</h3>
+                                </div>
                             </div>
                         </div>
-                    </div>
 
-                    <div class="tabs__panel" role="tabpanel" id="tab-3" aria-labelledby="tabbtn-3" hidden>
-                        <div class="cards cards--4">
-                            <div class="card"><span class="card__ico"><img src="assets/Postnatal_care.png"
-                                        alt="" /></span>
-                                <h3>Postnatal check-ups and care for new mothers</h3>
-                            </div>
-                            <div class="card"><span class="card__ico"><img src="assets/baby-boy.png" alt="" /></span>
-                                <h3>Newborn care, with our Level III NICU (42 beds) if your baby needs it</h3>
-                            </div>
-                            <div class="card"><span class="card__ico"><img src="assets/Antenatal_care.png"
-                                        alt="" /></span>
-                                <h3>Lactation counselling to help you with breastfeeding</h3>
-                            </div>
-                            <div class="card"><span class="card__ico"><img src="assets/hospital-bed.png"
-                                        alt="" /></span>
-                                <h3>Pregnancy to Parenthood Programme, to help you settle into life with your newborn
-                                </h3>
+                        <div class="tabs__panel" role="tabpanel" id="tab-3" aria-labelledby="tabbtn-3" hidden>
+                            <div class="cards cards--4">
+                                <div class="card"><span class="card__ico"><img src="assets/Postnatal_care.png"
+                                            alt="" /></span>
+                                    <h3>Postnatal check-ups and care for new mothers</h3>
+                                </div>
+                                <div class="card"><span class="card__ico"><img src="assets/baby-boy.png"
+                                            alt="" /></span>
+                                    <h3>Newborn care, with our Level III NICU (42 beds) if your baby needs it</h3>
+                                </div>
+                                <div class="card"><span class="card__ico"><img src="assets/Antenatal_care.png"
+                                            alt="" /></span>
+                                    <h3>Lactation counselling to help you with breastfeeding</h3>
+                                </div>
+                                <div class="card"><span class="card__ico"><img src="assets/hospital-bed.png"
+                                            alt="" /></span>
+                                    <h3>Pregnancy to Parenthood Programme, to help you settle into life with your
+                                        newborn</h3>
+                                </div>
                             </div>
                         </div>
                     </div>
