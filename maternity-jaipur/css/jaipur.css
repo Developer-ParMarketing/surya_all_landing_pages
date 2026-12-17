@@ -4204,3 +4204,94 @@ body {
         height: 44px;
     }
 }
+
+
+/* ============================================================
+   v13 — one consistent type scale on desktop and tablet
+   (phones use the v11 scale above)
+   ============================================================ */
+
+@media (min-width: 769px) {
+    /* card / band headings */
+    .closing h2 {
+        font-size: 2rem;
+        line-height: 1.3;
+    }
+    .midcta h2 {
+        font-size: 1.625rem;
+        line-height: 1.25;
+    }
+    .formcard__title,
+    .hero__form .formcard__title {
+        font-size: 1.375rem;
+        line-height: 1.3;
+    }
+    /* item titles: 17px bold */
+    .hero__points li,
+    .stages .tabs__name,
+    .stages__card .card h3,
+    .doc h3,
+    .bento .tile:not(.tile--hero) h3,
+    .steps__item p,
+    .acc__q {
+        font-size: 1.0625rem;
+        line-height: 1.45;
+    }
+    .tile--hero h3 {
+        font-size: 1.125rem;
+        line-height: 1.4;
+    }
+    /* paragraphs: 17px */
+    .hero__sub,
+    .lead,
+    .about__copy p,
+    .tabs__intro,
+    .highrisk__copy p,
+    .midcta p,
+    .acc__a p,
+    .closing p {
+        font-size: 1.0625rem;
+        line-height: 1.7;
+    }
+    /* secondary text: 15px */
+    .formcard__sub,
+    .hero__form .formcard__sub,
+    .doc__role,
+    .tile p,
+    .foot__col p,
+    .chip__txt {
+        font-size: .9375rem;
+        line-height: 1.55;
+    }
+    .chip__txt strong {
+        font-size: 1rem;
+    }
+    /* labels and fine print: 13px */
+    .field__label,
+    .field__err,
+    .foot__disc p,
+    .foot__bottom {
+        font-size: .8125rem;
+    }
+    /* inputs and buttons: 16px */
+    .field input,
+    .field select,
+    .hero__form .field input,
+    .hero__form .field select,
+    .btn,
+    .hero__form .formcard__btn {
+        font-size: 1rem;
+    }
+    .hdr .btn--sm {
+        font-size: .9375rem;
+    }
+}
+
+
+/* About: both paragraphs identical (same size, weight and colour) */
+
+.about__copy p,
+.about__copy .lead {
+    color: var(--ink-soft);
+    font-weight: 400;
+}
