@@ -48,7 +48,7 @@
             <div class="wrap hero__grid">
                 <div class="hero__text">
                     <h1 class="hero__title">
-                        Maternity Care in Jaipur,
+                        <span class="hero__l1">Maternity Care in Jaipur,</span>
                         <span>From Your First Check-up to Your Baby's First Cuddle</span>
                     </h1>
 
@@ -57,9 +57,9 @@
                     </p>
 
                     <ul class="hero__points">
-                        <li>Pregnancy check-ups with obstetricians and gynaecologists</li>
+                        <li>Obstetrician and Gynaecologist Checkup</li>
                         <li>Closer monitoring for high-risk pregnancies</li>
-                        <li>Delivery and newborn care, with a Level III NICU close at hand</li>
+                        <li>Delivery, newborn care, and Level III NICU</li>
                     </ul>
                 </div>
 
@@ -235,13 +235,13 @@
                                     <h3>Postnatal check-ups and care for new mothers</h3>
                                 </div>
                                 <div class="card"><span class="card__ico"><img src="assets/baby-boy.png" alt="" /></span>
-                                    <h3>Newborn care, with our Level III NICU (42 beds) if your baby needs it</h3>
+                                    <h3>Newborn care, with Level III NICU (42 beds)</h3>
                                 </div>
                                 <div class="card"><span class="card__ico"><img src="assets/Antenatal_care.png" alt="" /></span>
                                     <h3>Lactation counselling to help you with breastfeeding</h3>
                                 </div>
                                 <div class="card"><span class="card__ico"><img src="assets/hospital-bed.png" alt="" /></span>
-                                    <h3>Pregnancy to Parenthood Programme, to help you settle into life with your newborn</h3>
+                                    <h3>Pregnancy to Parenthood helps you settle into life with your newborn</h3>
                                 </div>
                             </div>
                         </div>
@@ -373,7 +373,7 @@
                 <div class="bento">
                     <div class="tile tile--hero reveal">
                         <span class="tile__big">Level III</span>
-                        <h3>neonatal intensive care unit (NICU), 42 beds</h3>
+                        <h3>Neonatal Intensive Care Unit (NICU), 42 beds</h3>
                     </div>
                     <div class="tile reveal" data-delay="1">
                         <span class="tile__ico">
@@ -612,9 +612,9 @@
     <!-- Page script (inside the page, so no separate JS file is needed) -->
     <script>
         /* ============================================================
-           SURYA HOSPITALS JAIPUR — Maternity page interactions
-           No libraries needed.
-           ============================================================ */
+                   SURYA HOSPITALS JAIPUR — Maternity page interactions
+                   No libraries needed.
+                   ============================================================ */
         (function() {
             "use strict";
 
@@ -656,6 +656,56 @@
                     el.classList.add("is-visible");
                 });
             }
+
+
+            /* ---------- Headings on one line ----------
+               Desktop/tablet: one shared size for all section headings, small enough that each fits on one line.
+               Hero: "Maternity Care in Jaipur," always on one line (phones too). */
+            function fitHeadings() {
+                var title = document.querySelector(".hero__title");
+                var l1 = document.querySelector(".hero__l1");
+                if (title && l1) {
+                    title.style.fontSize = "";
+                    var avail = title.clientWidth;
+                    var need = l1.getBoundingClientRect().width;
+                    if (need > avail) {
+                        var cur = parseFloat(getComputedStyle(title).fontSize);
+                        title.style.fontSize = Math.floor(cur * avail / need * 0.98) + "px";
+                    }
+                }
+
+                var heads = Array.prototype.slice.call(document.querySelectorAll(".h2"));
+                heads.forEach(function(h) {
+                    h.style.fontSize = "";
+                    h.classList.remove("is-wrap");
+                });
+                if (window.innerWidth <= 768 || !heads.length) return;
+
+                var base = parseFloat(getComputedStyle(heads[0]).fontSize);
+                var floor = 26;
+                var size = base;
+                heads.forEach(function(h) {
+                    if (h.scrollWidth > h.clientWidth) {
+                        size = Math.min(size, base * h.clientWidth / h.scrollWidth * 0.98);
+                    }
+                });
+                size = Math.max(Math.floor(size), floor);
+                heads.forEach(function(h) {
+                    h.style.fontSize = size + "px";
+                    if (h.scrollWidth > h.clientWidth + 1) h.classList.add("is-wrap");
+                });
+            }
+
+            var fitTimer;
+
+            function refit() {
+                clearTimeout(fitTimer);
+                fitTimer = setTimeout(fitHeadings, 80);
+            }
+            fitHeadings();
+            window.addEventListener("load", fitHeadings);
+            window.addEventListener("resize", refit);
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHeadings);
 
             var header = document.querySelector(".hdr");
 

@@ -4295,3 +4295,92 @@ body {
     color: var(--ink-soft);
     font-weight: 400;
 }
+
+
+/* ============================================================
+   v14 — headings on one line
+   The page script measures the headings and sets one shared size
+   that fits them on a single line. On phones, headings too long
+   for one line wrap into two balanced lines.
+   ============================================================ */
+
+.hero__l1 {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.h2 {
+    max-width: none;
+    text-wrap: balance;
+}
+
+.sec__head {
+    max-width: none;
+}
+
+@media (min-width: 769px) {
+    /* give the hero headline a little more room */
+    .hero__grid {
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, .72fr) 360px;
+    }
+    .h2 {
+        white-space: nowrap;
+        font-size: 2.375rem;
+    }
+    .h2.is-wrap {
+        white-space: normal;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+    .hero__grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+}
+
+
+/* wider text columns for About and High-risk, so their headings fit on one line at a larger size */
+
+@media (min-width: 993px) {
+    .about__grid {
+        grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+        gap: 48px;
+    }
+    .highrisk__grid {
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr);
+        gap: 48px;
+    }
+}
+
+
+/* the doctors heading can use the full width now that the arrows sit under the cards */
+
+.sec__head--row>div {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.sec__head--row .h2 {
+    max-width: none;
+}
+
+
+/* section headings scale with the screen and always stay smaller than the main headline */
+
+@media (min-width: 769px) {
+    .h2 {
+        font-size: clamp(1.75rem, 2.6vw, 2.375rem);
+    }
+}
+
+
+/* line 1 of the headline stays dark; only line 2 uses the pink gradient */
+
+.hero__title .hero__l1 {
+    display: inline-block;
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    color: var(--ink);
+    -webkit-text-fill-color: var(--ink);
+}
