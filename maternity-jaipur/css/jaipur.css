@@ -4044,3 +4044,163 @@ body {
         font-size: .84rem;
     }
 }
+
+
+/* ============================================================
+   v12 — slightly bigger logo
+   ============================================================ */
+
+.hdr__logo img {
+    height: 56px;
+}
+
+.foot__brand img {
+    width: 190px;
+}
+
+@media (max-width: 576px) {
+    .hdr__logo img {
+        height: 44px;
+    }
+    .foot__brand img {
+        width: 160px;
+    }
+}
+
+
+/* ============================================================
+   v12 — no visible dividing lines between sections:
+   every tinted section fades in and out of the page colour
+   ============================================================ */
+
+body {
+    background: var(--bg);
+}
+
+.hdr,
+.hdr.is-scrolled {
+    border-bottom: 0;
+}
+
+.hdr.is-scrolled {
+    box-shadow: 0 12px 30px -24px rgba(44, 44, 43, .35);
+}
+
+.hero {
+    background: linear-gradient(180deg, var(--bg) 0%, #fff4f7 45%, var(--bg) 100%);
+}
+
+.journey {
+    background: linear-gradient(180deg, var(--bg) 0%, var(--pink-soft) 22%, var(--pink-soft) 78%, var(--bg) 100%);
+}
+
+.highrisk {
+    background: linear-gradient(180deg, var(--bg) 0%, rgba(255, 250, 251, 0) 22%, rgba(255, 250, 251, 0) 78%, var(--bg) 100%), linear-gradient(135deg, var(--pink-soft) 0%, #fdf1f5 50%, var(--blue-soft) 100%);
+}
+
+.facilities {
+    background: linear-gradient(180deg, var(--bg) 0%, var(--blue-soft) 25%, var(--blue-soft) 75%, var(--bg) 100%);
+}
+
+
+/* footer: one colour, no inner line */
+
+.foot__grid {
+    border-bottom: 0;
+    padding-bottom: 12px;
+}
+
+.foot__disc {
+    padding-top: 8px;
+}
+
+.foot__bottom {
+    background: transparent;
+    border-top: 0;
+}
+
+
+/* phones: give the stage card's shadow room so it isn't cut off by the next section */
+
+@media (max-width: 768px) {
+    .journey {
+        padding-bottom: 72px;
+    }
+    .stages__card {
+        box-shadow: 0 18px 36px -22px rgba(44, 44, 43, .28);
+    }
+}
+
+
+/* keep the pink glow fully inside the hero so it never makes an edge under the header */
+
+.hero__glow--pink {
+    top: 60px;
+}
+
+@media (max-width: 768px) {
+    .hero__glow--pink {
+        top: 120px;
+    }
+}
+
+
+/* let the soft glows fade out naturally instead of being clipped at the hero's edges */
+
+.hero {
+    overflow: visible;
+}
+
+.hero__glow--pink {
+    top: 150px;
+    width: 480px;
+    height: 480px;
+}
+
+.hero__glow--blue {
+    top: 330px;
+    width: 380px;
+    height: 380px;
+}
+
+@media (max-width: 768px) {
+    .hero__glow--pink {
+        top: 160px;
+        width: 300px;
+        height: 300px;
+    }
+    .hero__glow--blue {
+        top: 560px;
+        width: 240px;
+        height: 240px;
+    }
+}
+
+
+/* bigger logo on desktop and laptop; header grows a little to fit it */
+
+:root {
+    --hdr-h: 88px;
+}
+
+.hdr__logo img {
+    height: 66px;
+}
+
+@media (max-width: 992px) {
+     :root {
+        --hdr-h: 76px;
+    }
+    .hdr__logo img {
+        height: 54px;
+    }
+}
+
+@media (max-width: 576px) {
+     :root {
+        --hdr-h: 68px;
+    }
+    .hdr__logo img {
+        height: 44px;
+    }
+}
