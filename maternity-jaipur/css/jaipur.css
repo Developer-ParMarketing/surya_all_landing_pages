@@ -4556,3 +4556,34 @@ body {
         margin-right: auto;
     }
 }
+
+
+/* ============================================================
+   v17 — High-risk photo: doctor and mother centred in the frame
+   ============================================================ */
+
+.photo-rect {
+    aspect-ratio: 4 / 3.5;
+}
+
+.photo-rect img {
+    object-position: 97% 50%;
+}
+
+@media (max-width: 992px) {
+    .photo-rect {
+        aspect-ratio: 16 / 10;
+    }
+    .photo-rect img {
+        object-position: 90% 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    .photo-rect {
+        aspect-ratio: 4 / 3.2;
+    }
+    .photo-rect img {
+        object-position: 95% 50%;
+    }
+}
