@@ -4494,3 +4494,50 @@ body {
         align-items: center;
     }
 }
+
+
+/* ============================================================
+   v16 — phones: the hero is one centred block
+   ============================================================ */
+
+@media (max-width: 768px) {
+    .hero__text {
+        text-align: center;
+    }
+    .hero__text .hero__sub {
+        text-align: center;
+        max-width: 34ch;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    /* tick list: centred as a block, ticks lined up on one edge */
+    .hero__text .hero__points {
+        display: inline-grid;
+        width: auto;
+        max-width: 100%;
+        margin: 0 auto;
+        text-align: left;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero__text .hero__sub {
+        max-width: 40ch;
+        text-wrap: balance;
+    }
+    .hero__sub strong {
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 380px) {
+    .hero__points li {
+        font-size: .9rem;
+        padding-left: 32px;
+    }
+    .hero__points li::before {
+        width: 22px;
+        height: 22px;
+        background-size: 12px;
+    }
+}
