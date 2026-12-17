@@ -4384,3 +4384,113 @@ body {
     color: var(--ink);
     -webkit-text-fill-color: var(--ink);
 }
+
+
+/* hero headline: exactly two lines; the page script sizes it so the longer line fits */
+
+.hero__title .hero__l2 {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+
+/* a little more room for the headline column on desktop */
+
+@media (min-width: 1201px) {
+    .hero__grid {
+        grid-template-columns: minmax(0, 1.45fr) minmax(0, .62fr) 350px;
+        gap: 30px;
+    }
+}
+
+
+/* each headline line is its own block that never wraps; the column never grows to fit it */
+
+.hero__grid>* {
+    min-width: 0;
+}
+
+.hero__title {
+    max-width: 100%;
+}
+
+.hero__title .hero__l1,
+.hero__title .hero__l2 {
+    display: table;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .hero__title .hero__l1,
+    .hero__title .hero__l2 {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+
+/* hero headline: line 2 kept on one line too, so the headline is always exactly two lines */
+
+.hero__title span:not(.hero__l1) {
+    white-space: nowrap;
+}
+
+
+/* ============================================================
+   v15 — bigger hero photo
+   ============================================================ */
+
+
+/* large screens: slightly wider page so the hero has room for a bigger photo */
+
+@media (min-width: 1500px) {
+     :root {
+        --wrap: 1380px;
+    }
+}
+
+@media (min-width: 1201px) {
+    .hero__grid {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, .85fr) 350px;
+        gap: 34px;
+    }
+    .hero__photo {
+        aspect-ratio: 4 / 5;
+    }
+}
+
+
+/* ---------- Doctor cards: registration number tag ---------- */
+
+.doc__meta {
+    position: relative;
+    display: inline-block;
+    margin: 14px 0 0;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--pink-soft);
+    color: var(--pink-dark);
+    font-size: .8125rem;
+    font-weight: 700;
+    letter-spacing: .01em;
+}
+
+.doc {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.doc__meta {
+    margin-top: auto;
+}
+
+.doc__role {
+    margin-bottom: 14px;
+}
+
+@media (max-width: 768px) {
+    .doc {
+        align-items: center;
+    }
+}
