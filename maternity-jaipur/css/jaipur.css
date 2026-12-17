@@ -4541,3 +4541,18 @@ body {
         background-size: 12px;
     }
 }
+
+
+/* hero headline: three lines, each kept whole */
+
+.hero__title .hero__l3 {
+    display: table;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .hero__title .hero__l3 {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}

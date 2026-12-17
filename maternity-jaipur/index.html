@@ -49,8 +49,8 @@
                 <div class="hero__text">
                     <h1 class="hero__title">
                         <span class="hero__l1">Maternity Care in Jaipur,</span>
-                        <span class="hero__l2">From Check-up to Cuddle</span>
-
+                        <span class="hero__l2">From First Check-up to</span>
+                        <span class="hero__l3">Baby's First Cuddle</span>
                     </h1>
 
                     <p class="hero__sub">Routine and high-risk pregnancy care, childbirth and newborn care at
@@ -103,7 +103,7 @@
                     <div class="formcard" id="formCard">
                         <div class="formcard__head">
                             <h2 class="formcard__title">Have a question about your pregnancy?</h2>
-                            <p class="formcard__sub">Leave your details and our maternity team in Jaipur will call you back.</p>
+                            <p class="formcard__sub">Leave your details and our maternity team will call you back.</p>
                         </div>
 
                         <form id="leadForm" class="formcard__form" method="post" action="process.php" novalidate>
@@ -554,8 +554,8 @@
         <section class="wrap">
             <div class="closing reveal">
                 <div class="closing__arch" aria-hidden="true"></div>
-                <h2>Our maternity team is a phone call away.</h2>
-                <p>Leave your details and we'll call you back.</p>
+                <h2>Get in Touch</h2>
+                <p>Leave your details and our maternity team will call you back.</p>
                 <a href="#consult" class="btn btn--white js-consult">Request a Consultation</a>
             </div>
         </section>
@@ -655,9 +655,9 @@
     <!-- Page script (inside the page, so no separate JS file is needed) -->
     <script>
         /* ============================================================
-                                                           SURYA HOSPITALS JAIPUR — Maternity page interactions
-                                                           No libraries needed.
-                                                           ============================================================ */
+           SURYA HOSPITALS JAIPUR — Maternity page interactions
+           No libraries needed.
+           ============================================================ */
         (function() {
             "use strict";
 
@@ -711,7 +711,10 @@
                     title.style.fontSize = "";
                     var avail = title.clientWidth;
                     var l2 = document.querySelector(".hero__l2");
-                    var need = Math.max(l1.getBoundingClientRect().width, l2 ? l2.getBoundingClientRect().width : 0);
+                    var need = 0;
+                    title.querySelectorAll("span").forEach(function(sp) {
+                        need = Math.max(need, sp.getBoundingClientRect().width);
+                    });
                     if (need > avail) {
                         var cur = parseFloat(getComputedStyle(title).fontSize);
                         title.style.fontSize = Math.floor(cur * avail / need * 0.98) + "px";
