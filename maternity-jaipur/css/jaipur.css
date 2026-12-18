@@ -4587,3 +4587,12 @@ body {
         object-position: 95% 50%;
     }
 }
+
+
+/* AI image label (same as the IVF page): the photo boxes hold it in their corner */
+
+.hero__photo,
+.framed,
+.photo-rect {
+    position: relative;
+}
