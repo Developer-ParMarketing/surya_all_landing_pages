@@ -21,8 +21,10 @@
     --white: #fff;
     --line: #f0e3e8;
     --navy: #0b1f33;
+
     --grad: linear-gradient(135deg, var(--pink) 0%, var(--pink-2) 55%, #b85ad6 100%);
     --grad-pb: linear-gradient(135deg, var(--pink) 0%, var(--blue) 100%);
+
     --r-sm: 10px;
     --r: 18px;
     --r-lg: 28px;
@@ -30,14 +32,13 @@
     --shadow: 0 18px 44px -20px rgba(44, 44, 43, .25);
     --shadow-lg: 0 34px 80px -30px rgba(44, 44, 43, .35);
     --shadow-pink: 0 16px 36px -14px rgba(237, 59, 110, .55);
+
     --font: 'Lato', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
     --hdr-h: 76px;
     --wrap: 1240px;
 }
 
-
 /* ---------- Base ---------- */
-
 *,
 *::before,
 *::after {
@@ -97,9 +98,7 @@ svg {
     padding: 88px 0;
 }
 
-
 /* ---------- Typography helpers ---------- */
-
 .eyebrow {
     display: inline-flex;
     align-items: center;
@@ -174,9 +173,7 @@ svg {
     white-space: nowrap;
 }
 
-
 /* ---------- Buttons ---------- */
-
 .btn {
     display: inline-flex;
     align-items: center;
@@ -237,11 +234,9 @@ svg {
     width: 100%;
 }
 
-
 /* ============================================================
    HEADER
    ============================================================ */
-
 .hdr {
     position: sticky;
     top: 0;
@@ -344,25 +339,26 @@ svg {
     transform: translateY(-7px) rotate(-45deg);
 }
 
-
 /* ============================================================
    HERO
    ============================================================ */
-
 .hero {
     position: relative;
     padding: 48px 0 90px;
-    background: radial-gradient(60% 70% at 10% 0%, var(--pink-tint) 0%, transparent 60%), radial-gradient(50% 60% at 100% 30%, var(--blue-soft) 0%, transparent 65%), var(--bg);
+    background:
+        radial-gradient(60% 70% at 10% 0%, var(--pink-tint) 0%, transparent 60%),
+        radial-gradient(50% 60% at 100% 30%, var(--blue-soft) 0%, transparent 65%),
+        var(--bg);
     overflow: hidden;
 }
 
-
 /* faint jaali (lattice) pattern, a nod to Jaipur's screens */
-
 .hero__pattern {
     position: absolute;
     inset: 0;
-    background-image: radial-gradient(circle at 12px 12px, rgba(237, 59, 110, .12) 2px, transparent 2.5px), radial-gradient(circle at 0 0, rgba(0, 163, 212, .08) 2px, transparent 2.5px);
+    background-image:
+        radial-gradient(circle at 12px 12px, rgba(237, 59, 110, .12) 2px, transparent 2.5px),
+        radial-gradient(circle at 0 0, rgba(0, 163, 212, .08) 2px, transparent 2.5px);
     background-size: 24px 24px;
     -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, .7), transparent 75%);
     mask-image: linear-gradient(180deg, rgba(0, 0, 0, .7), transparent 75%);
@@ -460,9 +456,7 @@ svg {
     object-fit: contain;
 }
 
-
 /* Arch frame (Jaipur jharokha shape) */
-
 .arch {
     position: relative;
     border-radius: 999px 999px var(--r-lg) var(--r-lg);
@@ -543,18 +537,18 @@ svg {
 }
 
 @keyframes floaty {
+
     0%,
     100% {
         transform: translateY(0);
     }
+
     50% {
         transform: translateY(-8px);
     }
 }
 
-
 /* Form card */
-
 .formcard {
     position: relative;
     background: #fff;
@@ -583,9 +577,11 @@ svg {
     0% {
         box-shadow: var(--shadow-lg), 0 0 0 0 rgba(237, 59, 110, .5);
     }
+
     70% {
         box-shadow: var(--shadow-lg), 0 0 0 18px rgba(237, 59, 110, 0);
     }
+
     100% {
         box-shadow: var(--shadow-lg), 0 0 0 0 rgba(237, 59, 110, 0);
     }
@@ -670,11 +666,9 @@ svg {
     margin-top: 4px;
 }
 
-
 /* ============================================================
    TRUST RIBBON
    ============================================================ */
-
 .ribbon {
     position: relative;
     z-index: 2;
@@ -730,11 +724,9 @@ svg {
     color: var(--muted);
 }
 
-
 /* ============================================================
    ABOUT
    ============================================================ */
-
 .about__grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -834,11 +826,9 @@ svg {
     border-color: var(--pink-tint);
 }
 
-
 /* ============================================================
    JOURNEY TABS
    ============================================================ */
-
 .journey {
     background: linear-gradient(180deg, #fff 0%, var(--pink-soft) 100%);
 }
@@ -934,6 +924,7 @@ svg {
         opacity: 0;
         transform: translateY(14px);
     }
+
     to {
         opacity: 1;
         transform: none;
@@ -1017,14 +1008,15 @@ svg {
     margin: 0;
 }
 
-
 /* ============================================================
    HIGH-RISK
    ============================================================ */
-
 .highrisk {
     position: relative;
-    background: radial-gradient(50% 70% at 0% 0%, rgba(237, 59, 110, .35) 0%, transparent 60%), radial-gradient(45% 60% at 100% 100%, rgba(0, 163, 212, .3) 0%, transparent 60%), var(--navy);
+    background:
+        radial-gradient(50% 70% at 0% 0%, rgba(237, 59, 110, .35) 0%, transparent 60%),
+        radial-gradient(45% 60% at 100% 100%, rgba(0, 163, 212, .3) 0%, transparent 60%),
+        var(--navy);
     color: rgba(255, 255, 255, .85);
     overflow: hidden;
 }
@@ -1076,11 +1068,9 @@ svg {
     object-position: 60% 50%;
 }
 
-
 /* ============================================================
    MID CTA
    ============================================================ */
-
 .midcta {
     margin: -44px 0 0;
     position: relative;
@@ -1111,11 +1101,9 @@ svg {
     flex-shrink: 0;
 }
 
-
 /* ============================================================
    DOCTORS SLIDER
    ============================================================ */
-
 .slider-nav {
     display: flex;
     gap: 10px;
@@ -1254,11 +1242,9 @@ svg {
     background: var(--pink);
 }
 
-
 /* ============================================================
    FACILITIES BENTO
    ============================================================ */
-
 .facilities {
     background: linear-gradient(180deg, var(--bg) 0%, var(--blue-soft) 100%);
 }
@@ -1422,11 +1408,9 @@ svg {
     color: var(--ink);
 }
 
-
 /* ============================================================
    STEPS
    ============================================================ */
-
 .steps {
     list-style: none;
     margin: 0;
@@ -1501,11 +1485,9 @@ svg {
     font-size: .98rem;
 }
 
-
 /* ============================================================
    FAQ
    ============================================================ */
-
 .faq {
     padding-top: 40px;
 }
@@ -1634,11 +1616,9 @@ svg {
     color: var(--ink-soft);
 }
 
-
 /* ============================================================
    CLOSING CTA
    ============================================================ */
-
 .closing {
     position: relative;
     overflow: hidden;
@@ -1684,11 +1664,9 @@ svg {
     position: relative;
 }
 
-
 /* ============================================================
    CONTACT + MAP
    ============================================================ */
-
 .contact__grid {
     display: grid;
     grid-template-columns: .9fr 1.1fr;
@@ -1767,11 +1745,9 @@ svg {
     display: block;
 }
 
-
 /* ============================================================
    FOOTER
    ============================================================ */
-
 .foot {
     background: var(--navy);
     color: rgba(255, 255, 255, .75);
@@ -1866,20 +1842,16 @@ svg {
     color: rgba(255, 255, 255, .6);
 }
 
-
 /* ============================================================
    MOBILE BAR
    ============================================================ */
-
 .mbar {
     display: none;
 }
 
-
 /* ============================================================
    SCROLL REVEAL
    ============================================================ */
-
 .js .reveal {
     opacity: 0;
     transform: translateY(28px);
@@ -1904,6 +1876,7 @@ svg {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {
@@ -1911,62 +1884,68 @@ svg {
         transition: none !important;
         scroll-behavior: auto !important;
     }
+
     .js .reveal {
         opacity: 1;
         transform: none;
     }
 }
 
-
 /* ============================================================
    RESPONSIVE
    ============================================================ */
 
-
 /* Large laptops: image moves under the text */
-
 @media (max-width: 1200px) {
     .hero__grid {
         grid-template-columns: 1.1fr .9fr;
-        grid-template-areas: "text form" "media form";
+        grid-template-areas:
+            "text form"
+            "media form";
         row-gap: 26px;
     }
+
     .hero__media {
         max-width: 520px;
     }
+
     .arch {
         aspect-ratio: 16 / 8;
         border-radius: 260px 260px var(--r-lg) var(--r-lg);
     }
+
     .arch img {
         object-position: 78% 30%;
     }
+
     .float-card--a {
         left: auto;
         right: 16px;
         bottom: 16px;
     }
+
     .float-card--b {
         right: auto;
         left: 16px;
         top: auto;
         bottom: 16px;
     }
+
     .docs {
         grid-auto-columns: calc((100% - 2 * 18px) / 3);
     }
 }
 
-
 /* Tablets */
-
 @media (max-width: 992px) {
-     :root {
+    :root {
         --hdr-h: 68px;
     }
+
     .sec {
         padding: 68px 0;
     }
+
     .hdr__nav {
         position: fixed;
         top: var(--hdr-h);
@@ -1982,51 +1961,66 @@ svg {
         visibility: hidden;
         transition: opacity .25s ease, transform .25s ease, visibility .25s;
     }
+
     .hdr__nav.is-open {
         transform: none;
         opacity: 1;
         visibility: visible;
     }
+
     .hdr__nav a {
         padding: 14px 6px;
         border-bottom: 1px solid var(--line);
         font-size: 1rem;
     }
+
     .hdr__nav a::after {
         display: none;
     }
+
     .hdr__cta {
         margin-left: auto;
     }
+
     .hdr__burger {
         display: flex;
     }
+
     .hero__grid {
         grid-template-columns: 1fr 1fr;
-        grid-template-areas: "text text" "media form";
+        grid-template-areas:
+            "text text"
+            "media form";
         align-items: stretch;
     }
+
     .hero__media {
         max-width: none;
     }
+
     .arch {
         aspect-ratio: auto;
         height: 100%;
         min-height: 360px;
         border-radius: 999px 999px var(--r-lg) var(--r-lg);
     }
+
     .arch img {
         object-position: 76% 40%;
     }
+
     .ribbon {
         grid-template-columns: repeat(2, 1fr);
     }
+
     .ribbon__item:nth-child(3)::before {
         display: none;
     }
+
     .ribbon__item:nth-child(n+3) {
         border-top: 1px solid var(--line);
     }
+
     .about__grid,
     .highrisk__grid,
     .faq__grid,
@@ -2034,118 +2028,147 @@ svg {
         grid-template-columns: 1fr;
         gap: 40px;
     }
+
     .about__media {
         max-width: 620px;
         margin: 0 auto;
         width: 100%;
     }
+
     .highrisk__media {
         max-width: 420px;
         margin: 0 auto;
         width: 100%;
     }
+
     .arch--wide {
         aspect-ratio: 4 / 4;
         height: auto;
         min-height: 0;
     }
+
     .cards,
     .cards--4 {
         grid-template-columns: repeat(2, 1fr);
     }
+
     .docs {
         grid-auto-columns: calc((100% - 18px) / 2);
     }
+
     .bento {
         grid-template-columns: 1fr 1fr;
     }
+
     .tile--hero {
         grid-row: auto;
         grid-column: span 2;
         min-height: 260px;
     }
+
     .bento .tile:nth-child(4) {
         grid-column: span 2;
     }
+
     .faq__side {
         position: static;
     }
+
     .foot__grid {
         grid-template-columns: 1fr 1fr;
     }
+
     .foot__brand {
         grid-column: span 2;
     }
 }
 
-
 /* Phones */
-
 @media (max-width: 768px) {
     body {
         padding-bottom: 76px;
     }
+
     .hdr__cta {
         display: none;
     }
+
     .hdr__burger {
         margin-left: auto;
     }
+
     .hero {
         padding: 28px 0 80px;
     }
+
     .hero__grid {
         grid-template-columns: 1fr;
-        grid-template-areas: "text" "media" "form";
+        grid-template-areas:
+            "text"
+            "media"
+            "form";
     }
+
     .arch {
         min-height: 0;
         height: auto;
         aspect-ratio: 16 / 10;
         border-radius: 999px 999px var(--r-lg) var(--r-lg) / 420px 420px var(--r-lg) var(--r-lg);
     }
+
     .hero .arch img {
         object-position: 78% 35%;
     }
+
     .float-card--a {
         right: 12px;
         bottom: 12px;
     }
+
     .float-card--b {
         left: 12px;
         bottom: 12px;
     }
+
     .tabs__list {
         grid-template-columns: 1fr;
         gap: 8px;
     }
+
     .tabs__btn {
         padding: 12px 16px;
     }
+
     .tabs__bar {
         display: none;
     }
+
     .midcta {
         flex-direction: column;
         align-items: flex-start;
         padding: 24px;
     }
+
     .midcta .btn {
         width: 100%;
     }
+
     .sec__head--row {
         flex-direction: column;
         align-items: flex-start;
     }
+
     .docs {
         grid-auto-columns: 78%;
     }
+
     .steps {
         grid-template-columns: 1fr;
         gap: 0;
         max-width: 460px;
         margin: 0 auto;
     }
+
     .steps::before,
     .steps::after {
         left: 30px;
@@ -2155,14 +2178,17 @@ svg {
         width: 3px;
         height: auto;
     }
+
     .steps::after {
         height: 0;
         transition: height 1.4s ease .3s;
     }
+
     .steps.is-visible::after {
         width: 3px;
         height: calc(100% - 60px);
     }
+
     .steps__item {
         display: flex;
         align-items: center;
@@ -2170,21 +2196,26 @@ svg {
         text-align: left;
         padding: 10px 0;
     }
+
     .steps__num {
         margin: 0;
         min-width: 62px;
     }
+
     .steps__item p {
         max-width: none;
         margin: 0;
     }
+
     .contact__map,
     .contact__map iframe {
         min-height: 320px;
     }
+
     .gallery {
         grid-template-columns: 1fr 1fr;
     }
+
     .mbar {
         display: flex;
         position: fixed;
@@ -2199,6 +2230,7 @@ svg {
         -webkit-backdrop-filter: blur(10px);
         box-shadow: 0 -10px 30px -16px rgba(44, 44, 43, .35);
     }
+
     .mbar__btn {
         display: flex;
         align-items: center;
@@ -2210,16 +2242,19 @@ svg {
         text-decoration: none;
         font-size: .98rem;
     }
+
     .mbar__btn svg {
         width: 20px;
         height: 20px;
     }
+
     .mbar__btn--pink {
         flex: 1;
         background: var(--grad);
         color: #fff;
         box-shadow: var(--shadow-pink);
     }
+
     .mbar__btn--call {
         width: 56px;
         background: var(--blue-soft);
@@ -2231,51 +2266,65 @@ svg {
     .wrap {
         padding: 0 16px;
     }
+
     .hero .arch {
         aspect-ratio: 4 / 3.4;
         border-radius: 999px 999px var(--r-lg) var(--r-lg);
     }
+
     .hero .arch img {
         object-position: 50% 0;
         transform: none;
     }
+
     .sec {
         padding: 56px 0;
     }
+
     .hdr__logo img {
         height: 38px;
     }
+
     .hero__points li {
         font-size: .93rem;
     }
+
     .formcard {
         padding: 24px 18px 20px;
     }
+
     .ribbon {
         width: calc(100% - 32px);
     }
+
     .ribbon__item {
         padding: 18px 10px;
     }
+
     .about__media {
         padding: 0 36px 36px 0;
     }
+
     .about__tag {
         left: 12px;
         bottom: 12px;
         padding: 10px 14px;
     }
+
     .teams {
         gap: 8px;
     }
+
     .teams__item {
         padding: 14px 6px;
         font-size: .85rem;
     }
+
     .cards,
     .cards--4 {
         grid-template-columns: 1fr;
     }
+
     .card {
         display: grid;
         grid-template-columns: 58px 1fr;
@@ -2283,27 +2332,34 @@ svg {
         align-items: center;
         padding: 18px;
     }
+
     .card__ico {
         grid-row: span 2;
         margin: 0;
     }
+
     .bento {
         grid-template-columns: 1fr;
     }
+
     .tile--hero,
     .bento .tile:nth-child(4) {
         grid-column: auto;
     }
+
     .closing {
         padding: 44px 20px;
     }
+
     .foot__grid {
         grid-template-columns: 1fr;
         gap: 30px;
     }
+
     .foot__brand {
         grid-column: auto;
     }
+
     .gallery {
         grid-template-columns: 1fr;
     }
@@ -2313,12 +2369,15 @@ svg {
     .float-card {
         padding: 8px 12px;
     }
+
     .float-card__big {
         font-size: 1.05rem;
     }
+
     .teams {
         grid-template-columns: 1fr;
     }
+
     .teams__item {
         flex-direction: row;
         justify-content: flex-start;
@@ -2326,11 +2385,9 @@ svg {
     }
 }
 
-
 /* ============================================================
    Doc-only content adjustments
    ============================================================ */
-
 .cinfo {
     align-items: center;
 }
@@ -2382,6 +2439,7 @@ svg {
     .foot__grid {
         grid-template-columns: 1fr;
     }
+
     .tile--wide {
         flex-direction: column;
         align-items: flex-start;
@@ -2393,9 +2451,7 @@ svg {
     margin-bottom: 10px;
 }
 
-
 /* Ad landing page: no menu, just logo + consultation button */
-
 .hdr__cta {
     margin-left: auto;
 }
@@ -2415,11 +2471,9 @@ svg {
     }
 }
 
-
 /* ============================================================
    DOCTORS SLIDER (transform based)
    ============================================================ */
-
 .docs-viewport {
     overflow: hidden;
     padding: 10px 6px 22px;
@@ -2479,11 +2533,9 @@ svg {
     }
 }
 
-
 /* ============================================================
    TIGHTER SPACING (less empty space between sections)
    ============================================================ */
-
 .sec {
     padding: 64px 0;
 }
@@ -2545,6 +2597,7 @@ svg {
     .sec {
         padding: 52px 0;
     }
+
     .highrisk {
         padding: 52px 0 88px;
     }
@@ -2554,20 +2607,21 @@ svg {
     .sec {
         padding: 44px 0;
     }
+
     .hero {
         padding: 24px 0 72px;
     }
+
     .highrisk {
         padding: 44px 0 84px;
     }
+
     .sec__head--row {
         align-items: flex-start;
     }
 }
 
-
 /* FAQ: heading centred above the questions (no empty left column) */
-
 .faq__grid {
     grid-template-columns: 1fr;
     max-width: 880px;
@@ -2583,21 +2637,16 @@ svg {
     margin-bottom: 0;
 }
 
-
 /* ============================================================
    v6 UPGRADES
    ============================================================ */
 
-
 /* ---------- Hero photo (clean crop, no baked-in shapes) ---------- */
-
 .hero .arch img {
     object-position: 45% 18%;
 }
 
-
 /* ---------- Stats strip with icons ---------- */
-
 .ribbon__item {
     display: flex;
     align-items: center;
@@ -2632,9 +2681,7 @@ svg {
     font-size: clamp(1.2rem, 1.9vw, 1.6rem);
 }
 
-
 /* ---------- About: one framed photo ---------- */
-
 .about__media {
     padding: 0 0 24px 24px;
 }
@@ -2664,9 +2711,7 @@ svg {
     box-shadow: var(--shadow-lg);
 }
 
-
 /* ---------- Care journey: numbered stage timeline + one panel ---------- */
-
 .stages {
     display: grid;
     grid-template-columns: 300px minmax(0, 1fr);
@@ -2813,9 +2858,7 @@ svg {
     line-height: 1.45;
 }
 
-
 /* ---------- Doctor cards ---------- */
-
 .doc {
     position: relative;
     text-align: left;
@@ -2896,9 +2939,7 @@ svg {
     color: var(--muted);
 }
 
-
 /* ---------- Spacing: even rhythm between sections ---------- */
-
 .sec {
     padding: 72px 0;
 }
@@ -2925,26 +2966,28 @@ svg {
     padding-top: 24px;
 }
 
-
 /* ---------- Responsive for the upgrades ---------- */
-
 @media (max-width: 992px) {
     .stages {
         grid-template-columns: 1fr;
         gap: 22px;
     }
+
     .stages .tabs__list {
         flex-direction: row;
         gap: 10px;
         overflow-x: auto;
         scrollbar-width: none;
     }
+
     .stages .tabs__list::-webkit-scrollbar {
         display: none;
     }
+
     .stages .tabs__list::before {
         display: none;
     }
+
     .stages .tabs__btn {
         flex: 1 0 auto;
         padding: 8px 16px 8px 8px;
@@ -2952,29 +2995,36 @@ svg {
         border-radius: 999px;
         background: #fff;
     }
+
     .stages .tabs__btn.is-active {
         border-color: var(--pink);
         background: var(--pink-soft);
     }
+
     .tabs__num {
         width: 38px;
         height: 38px;
         min-width: 38px;
         font-size: .95rem;
     }
+
     .stages .tabs__btn.is-active .tabs__num {
         box-shadow: none;
     }
+
     .stages .tabs__name {
         font-size: .98rem;
         white-space: nowrap;
     }
+
     .ribbon__item {
         justify-content: flex-start;
     }
+
     .sec {
         padding: 56px 0;
     }
+
     .about {
         padding-top: 64px;
     }
@@ -2984,19 +3034,24 @@ svg {
     .hero .arch img {
         object-position: 45% 22%;
     }
+
     .stages .tabs__list {
         flex-direction: column;
     }
+
     .stages .tabs__btn {
         border-radius: 16px;
     }
+
     .stages__card {
         padding: 22px 20px 10px;
     }
+
     .stages__card .cards,
     .stages__card .cards--4 {
         grid-template-columns: 1fr;
     }
+
     .stages__card .card {
         display: flex;
         grid-template-columns: none;
@@ -3007,33 +3062,36 @@ svg {
     .hero .arch img {
         object-position: 40% 10%;
     }
+
     .about__media {
         padding: 0 0 16px 16px;
     }
+
     .framed::before {
         inset: 16px 16px -16px -16px;
     }
+
     .ribbon__item {
         flex-direction: column;
         align-items: flex-start;
         gap: 10px;
         padding: 18px 16px;
     }
+
     .ribbon__ico {
         width: 40px;
         height: 40px;
         min-width: 40px;
     }
+
     .sec {
         padding: 48px 0;
     }
 }
 
-
 /* ============================================================
    v7 HERO — large photo with floating facts, form bar below
    ============================================================ */
-
 .hero {
     position: relative;
     padding: 56px 0 0;
@@ -3128,9 +3186,7 @@ svg {
     box-shadow: 0 6px 14px -6px rgba(237, 59, 110, .7);
 }
 
-
 /* ---------- Photo ---------- */
-
 .hero__visual {
     position: relative;
     padding: 10px 30px 0 30px;
@@ -3145,9 +3201,7 @@ svg {
     box-shadow: 0 40px 80px -36px rgba(201, 45, 89, .45);
 }
 
-
 /* the source photo has a soft fade at the bottom and left; zoom into the mother and baby */
-
 .hero__photo img {
     position: absolute;
     inset: 0;
@@ -3158,9 +3212,7 @@ svg {
     transform-origin: 74% 0;
 }
 
-
 /* soft pink wash at the bottom so the photo blends into the page */
-
 .hero__photo::after {
     content: "";
     position: absolute;
@@ -3169,9 +3221,7 @@ svg {
     background: linear-gradient(180deg, rgba(237, 59, 110, 0) 0%, rgba(237, 59, 110, .18) 100%);
 }
 
-
 /* ---------- Floating facts (frosted glass) ---------- */
-
 .chip {
     position: absolute;
     z-index: 2;
@@ -3239,18 +3289,18 @@ svg {
 }
 
 @keyframes chipFloat {
+
     0%,
     100% {
         transform: translateY(0);
     }
+
     50% {
         transform: translateY(-7px);
     }
 }
 
-
 /* ---------- Form bar ---------- */
-
 .formbar {
     position: relative;
     z-index: 3;
@@ -3311,29 +3361,28 @@ svg {
     display: none;
 }
 
-
 /* the section after the hero */
-
 .about {
     padding-top: 88px;
 }
 
-
 /* ---------- Hero responsive ---------- */
-
 @media (max-width: 1200px) {
     .hero__grid {
         grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
         grid-template-areas: none;
         gap: 36px;
     }
+
     .formbar .formcard {
         grid-template-columns: 1fr;
         gap: 18px;
     }
+
     .formbar .formcard__form {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
     .formcard__btn {
         grid-column: 1 / -1;
         margin-top: 4px !important;
@@ -3344,19 +3393,23 @@ svg {
     .hero {
         padding-top: 36px;
     }
+
     .hero__grid {
         grid-template-columns: 1fr;
         grid-template-areas: none;
         gap: 32px;
     }
+
     .hero__visual {
         max-width: 560px;
         width: 100%;
         margin: 0 auto;
     }
+
     .hero__photo {
         aspect-ratio: 4 / 3.6;
     }
+
     .formbar {
         margin-top: -32px;
     }
@@ -3366,9 +3419,11 @@ svg {
     .hero__grid {
         grid-template-areas: none;
     }
+
     .formbar .formcard__form {
         grid-template-columns: 1fr;
     }
+
     .formbar .formcard {
         padding: 22px 20px;
     }
@@ -3378,47 +3433,58 @@ svg {
     .hero__visual {
         padding: 0 8px;
     }
+
     .hero__photo {
         aspect-ratio: 4 / 4.2;
         border-radius: 28px;
     }
+
     .chip {
         padding: 8px 12px 8px 8px;
         gap: 8px;
         border-radius: 14px;
     }
+
     .chip__ico {
         width: 34px;
         height: 34px;
         min-width: 34px;
         border-radius: 10px;
     }
+
     .chip__ico svg {
         width: 18px;
         height: 18px;
     }
+
     .chip__txt strong {
         font-size: .9rem;
     }
+
     .chip__txt {
         font-size: .74rem;
     }
+
     .chip--nicu {
         left: -4px;
         top: 10%;
     }
+
     .chip--nabh {
         right: -4px;
         top: 44%;
     }
+
     .chip--er {
         left: 4px;
         bottom: 48px;
     }
+
     .hero__glow--pink {
         width: 320px;
         height: 320px;
     }
+
     .hero__glow--blue {
         width: 260px;
         height: 260px;
@@ -3427,9 +3493,7 @@ svg {
     }
 }
 
-
 /* keep the form bar clear of the text column; it only overlaps the photo */
-
 .hero__text {
     padding-bottom: 76px;
 }
@@ -3444,28 +3508,21 @@ svg {
     }
 }
 
-
 /* ============================================================
    v8 — mobile polish and fixes
    ============================================================ */
 
-
 /* no grey/blue flash when tapping on phones */
-
 * {
     -webkit-tap-highlight-color: transparent;
 }
 
-
 /* the sticky bar is gone, so no extra space at the bottom */
-
 body {
     padding-bottom: 0 !important;
 }
 
-
 /* ---------- High-risk photo: rounded rectangle ---------- */
-
 .photo-rect {
     border-radius: var(--r-lg);
     overflow: hidden;
@@ -3480,9 +3537,7 @@ body {
     object-position: 58% 50%;
 }
 
-
 /* ---------- Tablet & phone ---------- */
-
 @media (max-width: 992px) {
     .highrisk__media {
         order: -1;
@@ -3490,26 +3545,31 @@ body {
         width: 100%;
         margin: 0 auto;
     }
+
     .photo-rect {
         aspect-ratio: 16 / 10;
     }
 }
 
 @media (max-width: 768px) {
+
     /* tapping a button scrolls to the form without the pink ring */
     .formcard.is-highlight {
         animation: none;
     }
+
     /* How it works: simple numbered rows */
     .steps {
         display: grid;
         gap: 12px;
         max-width: none;
     }
+
     .steps::before,
     .steps::after {
         display: none;
     }
+
     .steps__item {
         display: flex;
         align-items: center;
@@ -3520,6 +3580,7 @@ body {
         border-radius: 18px;
         text-align: left;
     }
+
     .steps__num {
         width: 40px;
         height: 40px;
@@ -3531,39 +3592,49 @@ body {
         font-size: 1.05rem;
         box-shadow: none;
     }
+
     .steps__item:hover .steps__num {
         transform: none;
     }
+
     .steps__item p {
         font-size: .98rem;
         line-height: 1.5;
     }
+
     .sec__head--center {
         text-align: left;
     }
+
     /* High-risk: tighter on phones */
     .highrisk__grid {
         gap: 26px;
     }
+
     .conds {
         gap: 8px;
     }
+
     .conds li {
         padding: 7px 13px;
         font-size: .86rem;
     }
+
     /* Mid-page strip */
     .midcta {
         margin-top: -36px;
     }
+
     /* FAQ */
     .faq__side {
         text-align: left;
     }
+
     /* Footer */
     .foot {
         padding-top: 40px;
     }
+
     .foot__brand img {
         width: 140px;
     }
@@ -3573,17 +3644,21 @@ body {
     .photo-rect {
         aspect-ratio: 4 / 3.2;
     }
+
     .highrisk .btn,
     .midcta .btn,
     .closing .btn {
         width: 100%;
     }
+
     .closing h2 {
         font-size: 1.35rem;
     }
+
     .stages__card {
         padding: 18px 16px 6px;
     }
+
     .hdr .btn--sm {
         padding: 9px 14px;
         font-size: .84rem;
@@ -3594,21 +3669,22 @@ body {
     white-space: nowrap;
 }
 
-
 /* space between the closing band and the footer */
-
 .closing {
     margin-bottom: 72px;
 }
 
 @media (max-width: 768px) {
+
     /* mid-page card sits below the dark section instead of overlapping it */
     .midcta {
         margin-top: 24px;
     }
+
     .highrisk {
         padding-bottom: 52px;
     }
+
     /* facility tiles: icon beside the text */
     .bento .tile:not(.tile--hero) {
         display: flex;
@@ -3616,20 +3692,24 @@ body {
         gap: 16px;
         padding: 18px 20px;
     }
+
     .bento .tile:not(.tile--hero) .tile__ico {
         margin: 0;
         width: 48px;
         height: 48px;
         min-width: 48px;
     }
+
     .bento .tile:not(.tile--hero) h3 {
         margin: 0;
         font-size: 1.02rem;
     }
+
     .tile--hero {
         min-height: 0;
         padding: 26px 22px;
     }
+
     .closing {
         margin-bottom: 44px;
     }
@@ -3642,11 +3722,9 @@ body {
     }
 }
 
-
 /* ============================================================
    v9 — slider controls under the cards, centred mobile layout
    ============================================================ */
-
 .slider-ctrl {
     display: flex;
     align-items: center;
@@ -3688,6 +3766,7 @@ body {
 }
 
 @media (max-width: 768px) {
+
     /* headings and text centred on phones */
     .h2,
     .sec__head,
@@ -3700,19 +3779,23 @@ body {
     .formcard__head {
         text-align: center;
     }
+
     .sec__head--row {
         flex-direction: column;
         align-items: center;
     }
+
     .h2 {
         margin-left: auto;
         margin-right: auto;
     }
+
     .hero__sub,
     .about__copy p {
         margin-left: auto;
         margin-right: auto;
     }
+
     /* tick list stays readable: block centred, lines left-aligned */
     .hero__points {
         width: fit-content;
@@ -3720,52 +3803,61 @@ body {
         margin: 0 auto;
         text-align: left;
     }
+
     .conds {
         justify-content: center;
     }
+
     .midcta {
         flex-direction: column;
         align-items: center;
         text-align: center;
     }
+
     /* doctor card content centred */
     .doc {
         text-align: center;
     }
+
     .doc__av {
         margin: 0 auto 18px;
     }
+
     .doc::after {
         left: 50%;
         transform: translateX(-50%);
     }
+
     .doc:hover::after {
         width: 60%;
     }
+
     /* footer centred */
     .foot__grid {
         text-align: center;
     }
+
     .foot__brand {
         display: flex;
         flex-direction: column;
         align-items: center;
     }
+
     .foot__disc {
         text-align: center;
     }
 }
 
-
 /* phones: headings stay centred, paragraph text reads left-aligned */
-
 @media (max-width: 768px) {
+
     .hero__sub,
     .about__copy p,
     .tabs__intro,
     .highrisk__copy p {
         text-align: left;
     }
+
     .hero__sub,
     .about__copy p {
         margin-left: 0;
@@ -3773,11 +3865,9 @@ body {
     }
 }
 
-
 /* ============================================================
    v10 — hero: text | photo | vertical form
    ============================================================ */
-
 .hero {
     padding: 48px 0 72px;
 }
@@ -3829,9 +3919,7 @@ body {
     bottom: 10%;
 }
 
-
 /* vertical form card */
-
 .hero__form .formcard {
     display: block;
     padding: 28px 26px 26px;
@@ -3872,11 +3960,9 @@ body {
     grid-column: auto;
 }
 
-
 /* ============================================================
    v10 — High-risk section: light background that fits the page
    ============================================================ */
-
 .highrisk {
     background: linear-gradient(135deg, #fff 0%, var(--pink-soft) 55%, var(--blue-soft) 100%);
     color: var(--ink-soft);
@@ -3903,10 +3989,9 @@ body {
     box-shadow: 0 30px 60px -30px rgba(201, 45, 89, .4);
 }
 
-
 /* ---------- Responsive ---------- */
-
 @media (max-width: 1200px) {
+
     /* text on top; photo and form side by side */
     .hero__grid {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -3914,17 +3999,21 @@ body {
         gap: 32px;
         align-items: stretch;
     }
+
     .hero__text {
         grid-column: 1 / -1;
     }
+
     .hero__sub {
         max-width: 60ch;
     }
+
     .hero__visual {
         max-width: none;
         margin: 0;
         padding: 0 18px;
     }
+
     .hero__photo {
         aspect-ratio: auto;
         height: 100%;
@@ -3936,54 +4025,63 @@ body {
     .hero__grid {
         grid-template-columns: 1fr;
     }
+
     .hero__visual {
         padding: 0 8px;
     }
+
     .hero__photo {
         height: auto;
         min-height: 0;
         aspect-ratio: 4 / 4.2;
     }
+
     .chip--nicu {
         left: -4px;
     }
+
     .chip--nabh {
         right: -4px;
     }
+
     .chip--er {
         left: -4px;
         bottom: 8%;
     }
+
     .hero__form .formcard {
         padding: 22px 20px;
     }
 }
 
-
 /* ============================================================
    v11 — one consistent type scale on phones
    ============================================================ */
-
 @media (max-width: 768px) {
+
     /* headings */
     .hero__title {
         font-size: 2rem;
         line-height: 1.15;
     }
+
     .h2 {
         font-size: 1.625rem;
         line-height: 1.22;
     }
+
     .formcard__title,
     .hero__form .formcard__title {
         font-size: 1.25rem;
         line-height: 1.3;
     }
+
     .midcta h2,
     .closing h2 {
         font-size: 1.375rem;
         line-height: 1.3;
     }
+
     /* item titles: 16px bold */
     .hero__points li,
     .stages .tabs__name,
@@ -3996,9 +4094,11 @@ body {
         font-size: 1rem;
         line-height: 1.45;
     }
+
     .tile--hero h3 {
         font-size: 1.0625rem;
     }
+
     /* paragraphs: 16px */
     .hero__sub,
     .lead,
@@ -4011,6 +4111,7 @@ body {
         font-size: 1rem;
         line-height: 1.65;
     }
+
     /* secondary text: 14px */
     .formcard__sub,
     .hero__form .formcard__sub,
@@ -4021,6 +4122,7 @@ body {
         font-size: .875rem;
         line-height: 1.55;
     }
+
     /* labels and fine print: 13px */
     .field__label,
     .field__err,
@@ -4028,6 +4130,7 @@ body {
     .foot__bottom {
         font-size: .8125rem;
     }
+
     /* 16px inputs stop iPhones zooming in when a field is tapped */
     .field input,
     .field select,
@@ -4035,21 +4138,21 @@ body {
     .hero__form .field select {
         font-size: 1rem;
     }
+
     /* buttons */
     .btn,
     .hero__form .formcard__btn {
         font-size: .9375rem;
     }
+
     .hdr .btn--sm {
         font-size: .84rem;
     }
 }
 
-
 /* ============================================================
    v12 — slightly bigger logo
    ============================================================ */
-
 .hdr__logo img {
     height: 56px;
 }
@@ -4062,17 +4165,16 @@ body {
     .hdr__logo img {
         height: 44px;
     }
+
     .foot__brand img {
         width: 160px;
     }
 }
 
-
 /* ============================================================
    v12 — no visible dividing lines between sections:
    every tinted section fades in and out of the page colour
    ============================================================ */
-
 body {
     background: var(--bg);
 }
@@ -4095,16 +4197,16 @@ body {
 }
 
 .highrisk {
-    background: linear-gradient(180deg, var(--bg) 0%, rgba(255, 250, 251, 0) 22%, rgba(255, 250, 251, 0) 78%, var(--bg) 100%), linear-gradient(135deg, var(--pink-soft) 0%, #fdf1f5 50%, var(--blue-soft) 100%);
+    background:
+        linear-gradient(180deg, var(--bg) 0%, rgba(255, 250, 251, 0) 22%, rgba(255, 250, 251, 0) 78%, var(--bg) 100%),
+        linear-gradient(135deg, var(--pink-soft) 0%, #fdf1f5 50%, var(--blue-soft) 100%);
 }
 
 .facilities {
     background: linear-gradient(180deg, var(--bg) 0%, var(--blue-soft) 25%, var(--blue-soft) 75%, var(--bg) 100%);
 }
 
-
 /* footer: one colour, no inner line */
-
 .foot__grid {
     border-bottom: 0;
     padding-bottom: 12px;
@@ -4119,21 +4221,18 @@ body {
     border-top: 0;
 }
 
-
 /* phones: give the stage card's shadow room so it isn't cut off by the next section */
-
 @media (max-width: 768px) {
     .journey {
         padding-bottom: 72px;
     }
+
     .stages__card {
         box-shadow: 0 18px 36px -22px rgba(44, 44, 43, .28);
     }
 }
 
-
 /* keep the pink glow fully inside the hero so it never makes an edge under the header */
-
 .hero__glow--pink {
     top: 60px;
 }
@@ -4144,9 +4243,7 @@ body {
     }
 }
 
-
 /* let the soft glows fade out naturally instead of being clipped at the hero's edges */
-
 .hero {
     overflow: visible;
 }
@@ -4169,6 +4266,7 @@ body {
         width: 300px;
         height: 300px;
     }
+
     .hero__glow--blue {
         top: 560px;
         width: 240px;
@@ -4176,9 +4274,7 @@ body {
     }
 }
 
-
 /* bigger logo on desktop and laptop; header grows a little to fit it */
-
 :root {
     --hdr-h: 88px;
 }
@@ -4188,44 +4284,48 @@ body {
 }
 
 @media (max-width: 992px) {
-     :root {
+    :root {
         --hdr-h: 76px;
     }
+
     .hdr__logo img {
         height: 54px;
     }
 }
 
 @media (max-width: 576px) {
-     :root {
+    :root {
         --hdr-h: 68px;
     }
+
     .hdr__logo img {
         height: 44px;
     }
 }
 
-
 /* ============================================================
    v13 — one consistent type scale on desktop and tablet
    (phones use the v11 scale above)
    ============================================================ */
-
 @media (min-width: 769px) {
+
     /* card / band headings */
     .closing h2 {
         font-size: 2rem;
         line-height: 1.3;
     }
+
     .midcta h2 {
         font-size: 1.625rem;
         line-height: 1.25;
     }
+
     .formcard__title,
     .hero__form .formcard__title {
         font-size: 1.375rem;
         line-height: 1.3;
     }
+
     /* item titles: 17px bold */
     .hero__points li,
     .stages .tabs__name,
@@ -4237,10 +4337,12 @@ body {
         font-size: 1.0625rem;
         line-height: 1.45;
     }
+
     .tile--hero h3 {
         font-size: 1.125rem;
         line-height: 1.4;
     }
+
     /* paragraphs: 17px */
     .hero__sub,
     .lead,
@@ -4253,6 +4355,7 @@ body {
         font-size: 1.0625rem;
         line-height: 1.7;
     }
+
     /* secondary text: 15px */
     .formcard__sub,
     .hero__form .formcard__sub,
@@ -4263,9 +4366,11 @@ body {
         font-size: .9375rem;
         line-height: 1.55;
     }
+
     .chip__txt strong {
         font-size: 1rem;
     }
+
     /* labels and fine print: 13px */
     .field__label,
     .field__err,
@@ -4273,6 +4378,7 @@ body {
     .foot__bottom {
         font-size: .8125rem;
     }
+
     /* inputs and buttons: 16px */
     .field input,
     .field select,
@@ -4282,20 +4388,18 @@ body {
     .hero__form .formcard__btn {
         font-size: 1rem;
     }
+
     .hdr .btn--sm {
         font-size: .9375rem;
     }
 }
 
-
 /* About: both paragraphs identical (same size, weight and colour) */
-
 .about__copy p,
 .about__copy .lead {
     color: var(--ink-soft);
     font-weight: 400;
 }
-
 
 /* ============================================================
    v14 — headings on one line
@@ -4303,7 +4407,6 @@ body {
    that fits them on a single line. On phones, headings too long
    for one line wrap into two balanced lines.
    ============================================================ */
-
 .hero__l1 {
     display: inline-block;
     white-space: nowrap;
@@ -4319,14 +4422,17 @@ body {
 }
 
 @media (min-width: 769px) {
+
     /* give the hero headline a little more room */
     .hero__grid {
         grid-template-columns: minmax(0, 1.3fr) minmax(0, .72fr) 360px;
     }
+
     .h2 {
         white-space: nowrap;
         font-size: 2.375rem;
     }
+
     .h2.is-wrap {
         white-space: normal;
     }
@@ -4338,23 +4444,20 @@ body {
     }
 }
 
-
 /* wider text columns for About and High-risk, so their headings fit on one line at a larger size */
-
 @media (min-width: 993px) {
     .about__grid {
         grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
         gap: 48px;
     }
+
     .highrisk__grid {
         grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr);
         gap: 48px;
     }
 }
 
-
 /* the doctors heading can use the full width now that the arrows sit under the cards */
-
 .sec__head--row>div {
     flex: 1 1 auto;
     min-width: 0;
@@ -4364,18 +4467,14 @@ body {
     max-width: none;
 }
 
-
 /* section headings scale with the screen and always stay smaller than the main headline */
-
 @media (min-width: 769px) {
     .h2 {
         font-size: clamp(1.75rem, 2.6vw, 2.375rem);
     }
 }
 
-
 /* line 1 of the headline stays dark; only line 2 uses the pink gradient */
-
 .hero__title .hero__l1 {
     display: inline-block;
     background: none;
@@ -4385,17 +4484,13 @@ body {
     -webkit-text-fill-color: var(--ink);
 }
 
-
 /* hero headline: exactly two lines; the page script sizes it so the longer line fits */
-
 .hero__title .hero__l2 {
     display: inline-block;
     white-space: nowrap;
 }
 
-
 /* a little more room for the headline column on desktop */
-
 @media (min-width: 1201px) {
     .hero__grid {
         grid-template-columns: minmax(0, 1.45fr) minmax(0, .62fr) 350px;
@@ -4403,9 +4498,7 @@ body {
     }
 }
 
-
 /* each headline line is its own block that never wraps; the column never grows to fit it */
-
 .hero__grid>* {
     min-width: 0;
 }
@@ -4421,6 +4514,7 @@ body {
 }
 
 @media (max-width: 768px) {
+
     .hero__title .hero__l1,
     .hero__title .hero__l2 {
         margin-left: auto;
@@ -4428,23 +4522,18 @@ body {
     }
 }
 
-
 /* hero headline: line 2 kept on one line too, so the headline is always exactly two lines */
-
 .hero__title span:not(.hero__l1) {
     white-space: nowrap;
 }
-
 
 /* ============================================================
    v15 — bigger hero photo
    ============================================================ */
 
-
 /* large screens: slightly wider page so the hero has room for a bigger photo */
-
 @media (min-width: 1500px) {
-     :root {
+    :root {
         --wrap: 1380px;
     }
 }
@@ -4454,14 +4543,13 @@ body {
         grid-template-columns: minmax(0, 1.05fr) minmax(0, .85fr) 350px;
         gap: 34px;
     }
+
     .hero__photo {
         aspect-ratio: 4 / 5;
     }
 }
 
-
 /* ---------- Doctor cards: registration number tag ---------- */
-
 .doc__meta {
     position: relative;
     display: inline-block;
@@ -4495,21 +4583,21 @@ body {
     }
 }
 
-
 /* ============================================================
    v16 — phones: the hero is one centred block
    ============================================================ */
-
 @media (max-width: 768px) {
     .hero__text {
         text-align: center;
     }
+
     .hero__text .hero__sub {
         text-align: center;
         max-width: 34ch;
         margin-left: auto;
         margin-right: auto;
     }
+
     /* tick list: centred as a block, ticks lined up on one edge */
     .hero__text .hero__points {
         display: inline-grid;
@@ -4525,6 +4613,7 @@ body {
         max-width: 40ch;
         text-wrap: balance;
     }
+
     .hero__sub strong {
         white-space: nowrap;
     }
@@ -4535,6 +4624,7 @@ body {
         font-size: .9rem;
         padding-left: 32px;
     }
+
     .hero__points li::before {
         width: 22px;
         height: 22px;
@@ -4542,9 +4632,7 @@ body {
     }
 }
 
-
 /* hero headline: three lines, each kept whole */
-
 .hero__title .hero__l3 {
     display: table;
     white-space: nowrap;
@@ -4557,11 +4645,9 @@ body {
     }
 }
 
-
 /* ============================================================
    v17 — High-risk photo: doctor and mother centred in the frame
    ============================================================ */
-
 .photo-rect {
     aspect-ratio: 4 / 3.5;
 }
@@ -4574,6 +4660,7 @@ body {
     .photo-rect {
         aspect-ratio: 16 / 10;
     }
+
     .photo-rect img {
         object-position: 90% 50%;
     }
@@ -4583,16 +4670,37 @@ body {
     .photo-rect {
         aspect-ratio: 4 / 3.2;
     }
+
     .photo-rect img {
         object-position: 95% 50%;
     }
 }
 
-
 /* AI image label (same as the IVF page): the photo boxes hold it in their corner */
-
 .hero__photo,
 .framed,
 .photo-rect {
     position: relative;
+}
+
+/* doctor photo sits over the initials badge; initials show if no photo yet */
+.doc__av {
+    position: relative;
+    overflow: hidden;
+}
+
+.doc__av img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 20%;
+    border-radius: 50%;
+}
+
+.doc .doc__av {
+    width: 96px;
+    height: 96px;
+    font-size: 1.5rem;
 }
