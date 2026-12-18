@@ -4704,3 +4704,40 @@ body {
     height: 96px;
     font-size: 1.5rem;
 }
+
+/* ---------- Consent tick box (same wording as the IVF page) ---------- */
+.consent {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: .78rem;
+    line-height: 1.5;
+    color: var(--muted);
+    text-align: left;
+    cursor: pointer;
+}
+
+.field .consent input[type="checkbox"],
+.hero__form .field .consent input[type="checkbox"] {
+    -webkit-appearance: auto;
+    appearance: auto;
+    width: 17px;
+    height: 17px;
+    min-width: 17px;
+    margin: 2px 0 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+    accent-color: var(--pink);
+    cursor: pointer;
+}
+
+.consent a {
+    color: var(--pink);
+    text-decoration: underline;
+}
+
+.field--consent.is-invalid .consent {
+    color: #c8103e;
+}
