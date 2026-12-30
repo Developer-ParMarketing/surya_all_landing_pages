@@ -6,6 +6,7 @@ Main goal: visitors fill in the enquiry form.
 ## Files
 - `index.html`: page structure and all copy
 - `hriday-sparsh-logo.png`: logo used in the navbar. Do not recolour it
+- `hriday-sparsh-logo-light.png`: same logo with white lettering, for the black footer
 - `style.css`: full responsive styles. Colours, fonts and spacing are variables at the top
 
 ## How we work
@@ -45,7 +46,7 @@ Reference site used earlier: https://surya-fertility.vercel.app/. Do not copy "2
 - White `#FFFFFF`: background of every section and card.
 - Gold `#B8860B`: the main design colour. Buttons, icons, step numbers, headline accent, thin borders, soft glows. Button text on gold is white, as the client asked (contrast 3.25:1, so keep it semibold and never smaller than now). All text and icons on gold are white, across the whole site.
 - Black `#1B1B1B`: text, and only these dark areas: the two procedure illustrations, the mid-page form panel, the footer panel.
-- Maroon `#8B1538`: only the ECG lines, the emergency number in the navbar, the emergency icon under the hero, and a faint glow in the dark panels. The emergency FAQ card, facility icons and first-visit drawings are gold.
+- Maroon `#8B1538`: only the ECG lines and a faint glow in the dark panels. All emergency items are gold, as the client asked.
 - No cream, grey or pink section backgrounds. Softer shades are the brand gold with transparency (`--gold-soft`, `--gold-line`).
 - Glow: blurred gold circles in `section::before`, low opacity. Glass: `--glass` with `backdrop-filter`, used on forms, hero labels, facility cards and the closing panel.
 
@@ -65,7 +66,7 @@ Reference site used earlier: https://surya-fertility.vercel.app/. Do not copy "2
 - Cath lab, cardiac ICU and NABH details; full list of procedures
 - Cardiac enquiry number, general OPD timings, Clinical Establishment Registration No.
 - Consent wording and privacy policy link
-- White version of the logo for the black footer, and photos
+- Photos
 - Where form entries are sent (forms currently use `action="#"` and send nothing useful)
 
 Replace every `[TBC]`, `[Consent wording to be confirmed]` and `TODO` before going live.
