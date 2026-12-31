@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="848" viewBox="60 6 440 424" role="img"
+                  aria-label="Illustration of a family: grandparents, their daughter and a grandchild">
+  <defs>
+    <path id="face" d="M-31-10C-31-36-18-46 0-46S31-36 31-10C31 16 17 38 0 38S-31 16-31-10z" />
+  </defs>
+  <rect width="560" height="430" fill="#f7eedb" />
+  <path fill="#efdfbd" d="M96 430V208C96 100 178 30 280 30S464 100 464 208V430z" />
+  <path fill="none" stroke="#fff" stroke-width="3" opacity=".8" d="M112 430V210C112 110 186 46 280 46S448 110 448 210V430" />
+  <!-- Daughter, standing behind -->
+  <g transform="translate(176 138)">
+    <g transform="translate(0 -11)">
+    <path fill="#2d211c" d="M-42-6C-46-48-24-64 2-64 32-64 46-42 44-6 43 28 52 58 46 92H-46C-54 58-41 30-42-6z" />
+    <path fill="#b8860b" d="M-84 300V136C-84 96-62 80-24 70H24C62 80 84 96 84 136V300z" />
+    <path fill="#b5744a" d="M-14 20H14V66C10 84-10 84-14 66z" />
+    <path fill="#9c6039" opacity=".55" d="M-14 32C-4 44 6 44 14 34V48C4 54-6 54-14 46z" />
+    </g>
+    <use href="#face" fill="#c4835a" />
+    <path fill="#2d211c" d="M-34-4C-36-44-18-56 2-56 26-56 38-40 34-4 30-22 22-32 6-40-6-28-24-24-34-4z" />
+    <path fill="none" stroke="#fff" stroke-width="2.5" opacity=".7" d="M-22 72C-14 96 14 96 22 72" />
+  </g>
+  <!-- Grandmother -->
+  <g transform="translate(386 188)">
+    <g transform="translate(0 -11)">
+    <circle cx="26" cy="-46" r="21" fill="#4a4039" />
+    <path fill="#f3e2c0" d="M-88 260V132C-88 96-64 80-24 70H24C64 80 90 96 90 132V260z" />
+    <path fill="#b5744a" d="M-14 20H14V66C10 84-10 84-14 66z" />
+    <path fill="#9c6039" opacity=".55" d="M-14 32C-4 44 6 44 14 34V48C4 54-6 54-14 46z" />
+    <!-- Sari, over the shoulder -->
+    <path fill="#8b1538" d="M22 69C64 80 90 96 90 132V260H-88V206C-30 190 10 140 22 69z" />
+    <path fill="none" stroke="#d9ab4a" stroke-width="7" d="M20 70C8 140-32 186-88 202" />
+    <path fill="none" stroke="#fff" stroke-width="2" opacity=".18" d="M46 80C36 150-6 214-60 240M70 94C62 168 30 224-12 254" />
+    <path fill="#4a4039" d="M-36 6C-42-38-24-58 0-58S42-38 36 6z" />
+    </g>
+    <use href="#face" fill="#c4835a" />
+    <path fill="#4a4039" d="M-34-2C-36-40-20-56 0-56S36-40 34-2C30-24 18-36 0-42-18-36-30-24-34-2z" />
+    <path fill="none" stroke="#b9ada0" stroke-width="3" stroke-linecap="round" d="M-4-52C-18-46-28-34-31-18M4-52C18-46 28-34 31-18" />
+    <circle cy="-22" r="3" fill="#8b1538" />
+    <g fill="#d9ab4a"><circle cx="-33" cy="12" r="4" /><circle cx="33" cy="12" r="4" /></g>
+  </g>
+  <!-- Grandfather -->
+  <g transform="translate(268 204)">
+    <g transform="translate(0 -11)">
+    <path fill="#fff" d="M-98 260V140C-98 100-70 84-26 72H26C70 84 98 100 98 140V260z" />
+    <path fill="#a8683f" d="M-15 20H15V68C10 84-10 84-15 68z" />
+    <path fill="#8f5530" opacity=".55" d="M-15 32C-4 46 6 46 15 34V50C4 56-6 56-15 48z" />
+    <path fill="#f2ead9" d="M-26 72L-14 62C-8 80 8 80 14 62L26 72 6 96H-6z" />
+    <path fill="none" stroke="#dccfb4" stroke-width="2.5" d="M-6 96V168H6V96M-62 226V150M62 226V150" />
+    <g fill="#b8860b"><circle cy="112" r="2.6" /><circle cy="130" r="2.6" /><circle cy="148" r="2.6" /></g>
+    <g fill="#b87a50"><circle cx="-32" cy="-2" r="8" /><circle cx="32" cy="-2" r="8" /></g>
+    </g>
+    <use href="#face" fill="#b87a50" />
+    <path fill="#d8d0c4" d="M-34-6C-40-38-22-60 4-58 30-58 40-36 34-6 31-18 28-26 22-32 6-28-12-28-22-34-28-26-32-18-34-6z" />
+    <path fill="#d8d0c4" d="M0 14C-6 9-17 11-20 20-12 23-5 22 0 18 5 22 12 23 20 20 17 11 6 9 0 14z" />
+    <g fill="none" stroke="#2d211c" stroke-width="2.4"><circle cx="-14" cy="-5" r="10" /><circle cx="14" cy="-5" r="10" /><path d="M-4-6C-2-8 2-8 4-6M-24-7-32-9M24-7 32-9" /></g>
+  </g>
+  <!-- Daughter's hand on his shoulder -->
+  <path transform="translate(0 -10)" fill="#c4835a" d="M172 300C176 288 190 282 204 284 214 286 220 292 216 296 210 300 202 298 196 300 190 306 176 310 172 300z" />
+  <!-- Grandchild, in front -->
+  <g transform="translate(330 318) scale(.84)">
+    <g transform="translate(0 -11)">
+    <g fill="#2d211c"><circle cx="-40" cy="-14" r="15" /><circle cx="40" cy="-14" r="15" /></g>
+    <path fill="#cf9f45" d="M-62 160V104C-62 78-44 66-18 60H18C44 66 62 78 62 104V160z" />
+    <path fill="#b5744a" d="M-12 20H12V58C8 72-8 72-12 58z" />
+    </g>
+    <use href="#face" fill="#cd8f66" />
+    <path fill="#2d211c" d="M-34-4C-36-42-18-58 0-58S36-42 34-4C28-16 20-24 0-24S-28-16-34-4z" />
+    <g fill="#8b1538"><circle cx="-33" cy="-22" r="5" /><circle cx="33" cy="-22" r="5" /></g>
+  </g>
+  <!-- Faces: closed, smiling eyes -->
+  <g fill="none" stroke="#2d211c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M157 137q6-6 12 0M183 137q6-6 12 0M168 159q8 8 16 0" />
+    <path d="M367 187q6-6 12 0M393 187q6-6 12 0M377 209q9 8 18 0" />
+    <path d="M249 200q5-5 10 0M277 200q5-5 10 0M261 226q7 5 14 0" />
+    <path d="M314 319q5-6 10 0M336 319q5-6 10 0M323 334q7 8 14 0" />
+  </g>
+  <g fill="#8b1538" opacity=".2"><circle cx="314" cy="328" r="4.5" /><circle cx="346" cy="328" r="4.5" /></g>
+</svg>

@@ -19,16 +19,16 @@ Light, photo-led hospital page. Moderate heading sizes, compact spacing (`--sect
 
 - Floating white header with scroll progress line, emergency number and Contact Us
 1. Hero: white with a gold glow; message left, tall rounded photo with a gold outline and 2 floating labels in the middle, form right, details strip below. The photo is hidden from 961px to 1180px and moves below the form on smaller screens
-2. About: arched photo left; three questions light up on scroll
-3. Services: ECG, 2D echo and TMT tiles in one row, then 2 cards side by side (angioplasty, TAVI). Hidden radio buttons (`.step-1` to `.step-3`) switch the illustration steps. Keep the inputs before the `<svg>` in each `.stage`, because the CSS depends on that order
+2. About: photo left; a conversation (`.talk`) right, with the 3 questions as visitor speech bubbles and the cardiac team reply
+3. Services: three matching heart test cards (ECG, 2D echo, TMT), each an ivory `.test-screen` with a fine grid and a gold line drawing, then `.test-text`; then 2 cards side by side (Angioplasty, TAVI): title and text on top, `.stage` screen below. They stack only on phones (700px and below). The 3 steps play in a 14s CSS loop (`.play-*` classes, gold = body, black = device). The pause button is a checkbox read with `:has()`. People who prefer reduced motion see the finished state
 4. Family: heading and 3 points left, photo right opens up on scroll
-5. Mid-page form: rounded black panel with gold and maroon glow, dark glass form, glowing ECG line
+5. Mid-page form: ivory panel with golden brush wave and gold ECG line, white form card
 6. Doctors: 3 rounded cards with circular photo, corner circle, reg. no. pill and a bottom bar that grows on hover
 7. Facilities: photo and 2 tiles in one row
 8. First visit: one white panel with 3 line drawings (phone, calendar, heart with stethoscope) joined by one continuous line that draws itself on scroll
 9. FAQs: open on click; the emergency answer always stays visible
 10. Closing form: white glass panel over a gold glow
-11. Footer: rounded black panel with heading, round "Contact Us" button with rotating text, 4 columns; disclaimer and copyright below the panel
+11. Footer: ivory panel with golden brush wave, heading, round "Contact Us" button with rotating text, 4 columns; disclaimer and copyright below
 
 ## Animation rules
 - CSS only, no JavaScript: `animation-timeline: view()` inside `@supports` (section 6 of `style.css`). Browsers without support show the finished page.
@@ -38,16 +38,17 @@ Light, photo-led hospital page. Moderate heading sizes, compact spacing (`--sect
 
 ## Images
 Photos are temporary Unsplash stock, loaded from images.unsplash.com. Replace with real hospital photos in an `images/` folder before going live. Never use stock faces for the named doctors.
-Icons are SVG symbols at the top of `index.html`.
+Icons are SVG symbols at the top of `index.html`, viewBox 0 0 96 96, white shapes only; the tile is `.icon` in style.css. Designer's icons, do not redraw: `i-phone`, `i-emergency`, `i-chat` (doctor explains), `i-notes` (explained in simple words), `i-family`, `i-pin`, `i-clock`. Made to match: `i-visitor`, `i-care`, `i-ecg`, `i-medicine`, `i-mail`. New icons follow the same style: solid white, few details, thin cut lines, no outlines.
 
 Reference site used earlier: https://surya-fertility.vercel.app/. Do not copy "24/7", reviews, ratings, years-of-experience stats or "free consultation" from it, because they break the content rules.
 
 ## Colour system
 - White `#FFFFFF`: background of every section and card.
-- Gold `#B8860B`: the main design colour. Buttons, icons, step numbers, headline accent, thin borders, soft glows. Button text on gold is white, as the client asked (contrast 3.25:1, so keep it semibold and never smaller than now). All text and icons on gold are white, across the whole site.
-- Black `#1B1B1B`: text, and only these dark areas: the two procedure illustrations, the mid-page form panel, the footer panel.
-- Maroon `#8B1538`: only the ECG lines and a faint glow in the dark panels. All emergency items are gold, as the client asked.
-- No cream, grey or pink section backgrounds. Softer shades are the brand gold with transparency (`--gold-soft`, `--gold-line`).
+- Gold `#B8860B`: the main design colour. Buttons, step numbers, headline accent, thin borders, soft glows. Button text on gold is white, as the client asked (contrast 3.25:1, so keep it semibold and never smaller than now). All text on gold is white.
+- Bronze `#AE7C45` (`--bronze`): icon tiles only. It is the designer's icon colour and matches the logo. Tiles have a soft top light, a thin frame (`--frame` is the gap) and a faint shadow; keep them quiet and small.
+- Black `#1B1B1B`: text, button hover, and the device lines in the procedure drawings. There are no dark areas on the page; the client rejected them.
+- Maroon `#8B1538`: only the ECG line in the banner label.
+- Ivory `--ivory`: only the mid-page form and footer panels, with the brand wave (`.brand-wave`). The client rejected black panels with blurry gradients. Softer shades are the brand gold with transparency (`--gold-soft`, `--gold-line`).
 - Glow: blurred gold circles in `section::before`, low opacity. Glass: `--glass` with `backdrop-filter`, used on forms, hero labels, facility cards and the closing panel.
 
 ## Fonts
@@ -70,3 +71,13 @@ Reference site used earlier: https://surya-fertility.vercel.app/. Do not copy "2
 - Where form entries are sent (forms currently use `action="#"` and send nothing useful)
 
 Replace every `[TBC]`, `[Consent wording to be confirmed]` and `TODO` before going live.
+
+## Manager's review (applied)
+- Titles: the banner headline and "Have questions..." titles stay on two lines at most, at every size. Banner bullets stay on one line each.
+- Brand assets, cut from the official logo, flyer and golden heart files: `images/brand-ring.webp` (ring and pulse, `--brand-ring`), `images/brand-wave.webp` (`.brand-wave`), `images/golden-heart.webp`. Use these, never invented hearts or waves. The old `#panel-wave` drawing is gone.
+- Logo: `images/hriday-sparsh-logo-no-tagline.png`. The only tagline allowed by the brand book is the banner headline.
+- Phone numbers are written `+91 22 6153 8999`. Never mix +91 and 022.
+- Procedure illustrations play by themselves; steps 1, 2, 3 are radio buttons you can click, and the round button pauses and plays (CSS only).
+- The closing form is the top part of the footer panel. The round Contact Us button is gone.
+- Copy is short: one idea per line, a small title above each step.
+- About photo: `images/doctor-listening.webp`, because the section is about listening. Family section: an open patient file (`.file`). The case number is crossed out by a heartbeat, and a photo (`.family-art`) is clipped to the page. It is `family-consultation.webp`; a spare drawn portrait is saved as `images/family-portrait.svg`. The golden heart is used only in the footer panel. Never use the same photo twice.
