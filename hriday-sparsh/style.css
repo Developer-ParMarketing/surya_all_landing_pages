@@ -400,6 +400,31 @@ main > section {
   justify-self: start;
 }
 
+/* Label on every AI-generated photo. Put it inside the photo frame, after the image */
+.ai-label {
+  position: absolute;
+  z-index: 1;
+  right: 20px;
+  bottom: 18px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: rgb(255 255 255 / 92%);
+  box-shadow: 0 4px 14px rgb(27 27 27 / 12%);
+  color: var(--black);
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/* On the heart test cards and procedure illustrations it sits at the top right */
+.ai-label-top {
+  top: 16px;
+  right: 16px;
+  bottom: auto;
+  border: 1px solid var(--line);
+}
+
 /* 4. Header: a floating bar over the page */
 .site-header {
   position: sticky;
@@ -553,14 +578,7 @@ main > .hero {
   object-fit: cover;
 }
 
-/* Keeps the lower label clear of the photo */
-.hero-photo::after {
-  content: "";
-  position: absolute;
-  inset: 55% 0 0;
-  background: linear-gradient(transparent, rgb(27 27 27 / 40%));
-}
-
+/* Labels sit in the empty parts of the photo: top left and along the bottom edge */
 .hero-chips li {
   position: absolute;
   display: flex;
@@ -595,21 +613,21 @@ main > .hero {
 }
 
 .hero-chips li:nth-child(1) {
-  bottom: 28px;
+  bottom: -34px;
   left: -28px;
 }
 
 .hero-chips li:nth-child(2) {
   top: 34px;
-  right: -26px;
+  left: -28px;
 }
 
 .hero-chips .chip-ecg {
   flex-direction: column;
   align-items: stretch;
-  gap: 6px;
-  width: 196px;
-  padding: 14px 18px;
+  gap: 4px;
+  width: 184px;
+  padding: 10px 16px;
 }
 
 .chip-ecg path {
@@ -692,14 +710,13 @@ main > .hero {
 }
 
 .about-photo {
-  overflow: clip;
   position: relative;
+  overflow: clip;
   min-height: 440px;
-  border-radius: 180px 180px var(--radius) var(--radius);
+  border-radius: var(--radius);
   background: var(--gold-soft);
 }
 
-.about-photo img,
 .family-photo img,
 .facility-photo img {
   position: absolute;
@@ -707,6 +724,13 @@ main > .hero {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+.about-photo img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(0.8);
 }
 
 .about-text {
@@ -763,6 +787,7 @@ main > .hero {
 }
 
 .test {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -823,7 +848,7 @@ main > .hero {
 .test-echo svg {
   flex: 1;
   min-height: 0;
-  margin-top: 10px;
+  margin-top: 46px;   /* keeps the scan below the label */
 }
 
 .sweep {
@@ -2170,11 +2195,13 @@ main > .facilities {
     order: 3;
     width: calc(100% - 28px);
     max-width: 460px;
-    margin: 0 auto 14px;
+    margin: 20px auto 40px;
   }
 
+  /* Same shape as the photo, so nothing is cropped */
   .hero-photo {
-    height: 440px;
+    height: auto;
+    aspect-ratio: 4 / 5;
   }
 
   .about-photo {
@@ -2265,7 +2292,6 @@ main > .facilities {
 
   .about-photo {
     min-height: 330px;
-    border-radius: 150px 150px 22px 22px;
   }
 
   .tests {
@@ -2293,7 +2319,7 @@ main > .facilities {
   .stage > svg {
     width: 130%;
     max-width: none;
-    margin: 24px -15% 104px;
+    margin: 40px -15% 104px;
   }
 
   .stage-note {
@@ -2340,6 +2366,7 @@ main > .facilities {
   .facility {
     min-height: 170px;
     padding: 22px 20px;
+    grid-column: 1/-1;
   }
 
   /* Steps run down the page instead of across */
@@ -2366,18 +2393,33 @@ main > .facilities {
     padding: 0 8px;
   }
 
+  .ai-label {
+    right: 12px;
+    bottom: 12px;
+    padding: 4px 9px;
+    font-size: 0.66rem;
+  }
+  .test-tmt svg {
+    margin-top: 26px;
+  }
+  .ai-label-top {
+    top: 10px;
+    right: 10px;
+    bottom: auto;
+  }
   .hero-photo {
-    height: 380px;
     border-radius: 32px;
   }
   .hero-visual::before {
     border-radius: 32px;
   }
   .hero-chips li:nth-child(1) {
+    bottom: -44px;
     left: -14px;
   }
   .hero-chips li:nth-child(2) {
-    right: -14px;
+    top: -30px;
+    left: -14px;
   }
 
   .site-footer {
