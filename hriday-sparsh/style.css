@@ -62,7 +62,7 @@
   --font-heading: "Cormorant", Georgia, serif; /* titles */
   --font-body: "Poppins", system-ui, sans-serif; /* everything else */
 
-  --radius: 26px;
+  --radius: 20px; /* every card, photo, form field and button */
   --shadow: 0 20px 60px rgb(27 27 27 / 8%);
   --section-space: clamp(30px, 3.1vw, 44px); /* half the gap between two sections */
   --header-height: 84px;
@@ -278,8 +278,7 @@ main > section {
 }
 
 /* The frame settles onto the tile when its row is pointed at */
-li:hover > .icon,
-.header-phone:hover .icon {
+li:hover > .icon {
   --frame: 1px;
 }
 
@@ -287,7 +286,7 @@ li:hover > .icon,
   display: inline-block;
   padding: 14px 30px;
   border: 0;
-  border-radius: 99px;
+  border-radius: var(--radius);
   background: linear-gradient(100deg, var(--gold) 50%, var(--black) 50%) 0 0 /
     210% 100%;
   color: var(--white);
@@ -303,6 +302,12 @@ li:hover > .icon,
     background-position 0.45s cubic-bezier(0.3, 0.7, 0.2, 1),
     color 0.25s;
   box-shadow: var(--glow-button);
+}
+
+/* In forms the button is as wide as the fields */
+.enquiry-form .btn {
+  grid-column: 1 / -1;
+  justify-self: stretch;
 }
 
 /* Black sweeps across the button */
@@ -383,7 +388,7 @@ li:hover > .icon,
   width: 100%;
   padding: 10px 15px;
   border: 1px solid #8c8c8c;
-  border-radius: 14px;
+  border-radius: var(--radius);
   background: var(--white);
   color: var(--black);
   font: inherit;
@@ -425,10 +430,6 @@ li:hover > .icon,
   accent-color: var(--gold);
 }
 
-.enquiry-form .btn {
-  justify-self: start;
-}
-
 /* Label on every AI-generated photo. Put it inside the photo frame, after the image */
 .ai-label {
   position: absolute;
@@ -467,7 +468,7 @@ li:hover > .icon,
   height: var(--header-height);
   margin: 14px auto calc(-14px - var(--header-height));
   padding: 0 10px 0 28px;
-  border-radius: 24px;
+  border-radius: var(--radius);
   background: rgb(255 255 255 / 95%);
   box-shadow: 0 12px 40px rgb(27 27 27 / 8%);
   border: 1px solid var(--gold-line);
@@ -499,29 +500,6 @@ li:hover > .icon,
 
 .site-nav a:hover {
   background-size: 100% 2px;
-}
-
-.header-phone {
-  display: flex;
-  flex: none;
-  align-items: center;
-  gap: 10px;
-  color: var(--gold);
-  font-size: 0.8rem;
-  line-height: 1.25;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.header-phone strong {
-  font-size: 0.92rem;
-  font-weight: 600;
-}
-
-.site-header .btn {
-  padding: 14px 26px;
-  border-radius: 16px;
-  font-size: 0.95rem;
 }
 
 .scroll-progress {
@@ -613,14 +591,14 @@ main > .hero {
   position: absolute;
   inset: 18px -14px -14px 18px;
   border: 1.5px solid var(--gold);
-  border-radius: 40px;
+  border-radius: var(--radius);
 }
 
 .hero-photo {
   position: relative;
   overflow: clip;
   height: 520px;
-  border-radius: 40px;
+  border-radius: var(--radius);
   background: var(--gold-soft);
   box-shadow: 0 30px 70px rgb(27 27 27 / 16%);
 }
@@ -638,7 +616,7 @@ main > .hero {
   align-items: center;
   gap: 12px;
   padding: 12px 20px 12px 12px;
-  border-radius: 20px;
+  border-radius: var(--radius);
   background: rgb(255 255 255 / 78%);
   box-shadow: 0 16px 40px rgb(27 27 27 / 20%);
   color: var(--text-soft);
@@ -694,7 +672,7 @@ main > .hero {
   grid-template-columns: minmax(0, 1fr);
   gap: 12px;
   overflow: clip;
-  border-radius: 32px;
+  border-radius: var(--radius);
   box-shadow:
     0 30px 80px rgb(184 134 11 / 24%),
     0 0 0 1px var(--gold-line);
@@ -706,10 +684,6 @@ main > .hero {
   inset: 0 0 auto;
   height: 5px;
   background: var(--gold);
-}
-
-.hero .enquiry-form .btn {
-  justify-self: stretch;
 }
 
 .info-strip {
@@ -833,7 +807,7 @@ main > .hero {
 .questions li {
   padding: 12px 26px 14px;
   border: 1px solid var(--gold-line);
-  border-radius: 28px 28px 8px 28px;
+  border-radius: var(--radius) var(--radius) 6px var(--radius);
   background: var(--ivory);
   box-shadow: 0 12px 30px rgb(184 134 11 / 13%);
   font-family: var(--font-heading);
@@ -870,7 +844,7 @@ main > .hero {
   margin: 0;
   padding: 14px 24px;
   border: 1px solid var(--gold);
-  border-radius: 28px 28px 28px 8px;
+  border-radius: var(--radius) var(--radius) var(--radius) 6px;
   background: var(--white);
   font-weight: 500;
   transform-origin: 0 100%;
@@ -898,7 +872,7 @@ main > .hero {
 .test {
   padding: 10px;
   border: 1px solid var(--line);
-  border-radius: 34px;
+  border-radius: var(--radius);
   background: var(--white);
   box-shadow: var(--shadow);
   transition:
@@ -916,7 +890,7 @@ main > .hero {
   position: relative;
   overflow: clip;
   border: 1px solid var(--gold-line);
-  border-radius: 25px;
+  border-radius: var(--radius);
   background:
     linear-gradient(rgb(184 134 11 / 9%) 1px, transparent 1px) 0 -1px / 100%
       22px,
@@ -1020,7 +994,7 @@ main > .hero {
   flex-direction: column;
   padding: 10px;
   border: 1px solid var(--line);
-  border-radius: 34px;
+  border-radius: var(--radius);
   background: var(--white);
   box-shadow: var(--shadow);
 }
@@ -1691,7 +1665,7 @@ main > .hero {
   grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
   margin-top: 38px;
   padding: 16px;
-  border-radius: 0 30px 30px;
+  border-radius: 0 var(--radius) var(--radius);
   background: linear-gradient(170deg, #f1e3c1, #e9d6a9);
   box-shadow: 0 26px 60px rgb(120 88 20 / 17%);
 }
@@ -1728,7 +1702,7 @@ main > .hero {
   justify-items: center;
   gap: 18px;
   padding: 38px 32px 24px;
-  border-radius: 6px 0 0 18px;
+  border-radius: 6px 0 0 var(--radius);
   background: linear-gradient(90deg, #fffdf8 86%, #f3ead6);
 }
 
@@ -1736,7 +1710,7 @@ main > .hero {
   display: grid;
   align-content: center;
   padding: 30px clamp(28px, 4vw, 60px) 30px clamp(36px, 4.6vw, 68px);
-  border-radius: 0 18px 18px 0;
+  border-radius: 0 var(--radius) var(--radius) 0;
   background: linear-gradient(90deg, #f6eedd, var(--white) 9%);
 }
 
@@ -1859,7 +1833,7 @@ main > .mid-form,
   position: relative;
   overflow: clip;
   border: 1px solid var(--gold-line);
-  border-radius: 48px;
+  border-radius: var(--radius);
   background: var(--ivory);
   isolation: isolate;
 }
@@ -1973,7 +1947,7 @@ main > .mid-form {
   overflow: clip;
   padding: 24px 26px 28px;
   border: 1px solid var(--line);
-  border-radius: 28px;
+  border-radius: var(--radius);
   background: var(--white);
   box-shadow: var(--shadow);
   transition:
@@ -2105,7 +2079,7 @@ main > .mid-form {
   margin-top: auto;
   padding: 16px 18px 13px;
   border: 1px solid var(--gold-line);
-  border-radius: 18px;
+  border-radius: var(--radius);
   background: var(--ivory);
 }
 
@@ -2229,7 +2203,7 @@ main > .mid-form {
 .doctor .doctor-reg {
   margin: 16px 0 0;
   padding: 5px 14px;
-  border-radius: 99px;
+  border-radius: var(--radius);
   background: var(--gold-soft);
   color: var(--black);
   font-size: 0.88rem;
@@ -2289,7 +2263,7 @@ main > .facilities {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   overflow: clip;
   margin-top: 20px;
-  border-radius: 40px;
+  border-radius: var(--radius);
   background: var(--white);
   box-shadow: var(--shadow);
   counter-reset: step;
@@ -2814,21 +2788,6 @@ main > .facilities {
 }
 
 @media (max-width: 1240px) {
-  .header-phone span {
-    display: none;
-  }
-
-  .header-phone {
-    justify-content: center;
-    width: 48px;
-    height: 48px;
-  }
-
-  .header-phone .icon {
-    width: 40px;
-    height: 40px;
-  }
-
   .site-header {
     gap: 18px;
   }
@@ -2968,12 +2927,12 @@ main > .facilities {
     grid-template-columns: minmax(0, 1fr);
   }
   .file-person {
-    border-radius: 6px 18px 0 0;
+    border-radius: 6px var(--radius) 0 0;
     background: linear-gradient(#fffdf8 88%, #f3ead6);
   }
   .file-notes {
     padding: 26px 32px 24px;
-    border-radius: 0 0 18px 18px;
+    border-radius: 0 0 var(--radius) var(--radius);
     background: linear-gradient(#f6eedd, var(--white) 9%);
   }
 
@@ -3040,11 +2999,10 @@ main > .facilities {
   }
   .procedure {
     padding: 8px;
-    border-radius: 30px;
+    border-radius: var(--radius);
   }
 
   :root {
-    --radius: 22px;
     --header-height: 66px;
   }
 
@@ -3058,20 +3016,11 @@ main > .facilities {
     width: calc(100% - 16px);
     margin: 8px auto calc(-8px - var(--header-height));
     padding: 0 8px 0 16px;
-    border-radius: 20px;
+    border-radius: var(--radius);
   }
 
   .logo img {
     height: 42px;
-  }
-  .site-header .btn {
-    padding: 11px 15px;
-    border-radius: 14px;
-    font-size: 0.9rem;
-  }
-  .header-phone {
-    width: 46px;
-    height: 46px;
   }
 
   main > .hero {
@@ -3081,9 +3030,6 @@ main > .facilities {
   .enquiry-form {
     grid-template-columns: minmax(0, 1fr);
     padding: 22px 18px;
-  }
-  .enquiry-form .btn {
-    justify-self: stretch;
   }
 
   .about-photo {
@@ -3116,16 +3062,16 @@ main > .facilities {
   }
   .test {
     padding: 8px;
-    border-radius: 30px;
+    border-radius: var(--radius);
   }
   .test-screen {
-    border-radius: 23px;
+    border-radius: var(--radius);
   }
 
   .file {
     margin: 36px -8px 0;
     padding: 9px;
-    border-radius: 0 24px 24px;
+    border-radius: 0 var(--radius) var(--radius);
   }
   .file-person {
     padding: 34px 18px 18px;
@@ -3138,16 +3084,9 @@ main > .facilities {
     font-size: 0.97rem;
   }
   .section-head {
+    flex-wrap: wrap;
     align-items: center;
-    gap: 10px;
-  }
-  .section-head h2 {
-    font-size: 1.78rem;
-  }
-  .section-head .btn {
-    flex: none;
-    padding: 11px 16px;
-    font-size: 0.86rem;
+    gap: 12px;
   }
   .services .procedures-head {
     margin-top: 32px;
@@ -3166,7 +3105,7 @@ main > .facilities {
   /* Steps run down the page instead of across */
   .steps {
     grid-template-columns: minmax(0, 1fr);
-    border-radius: 30px;
+    border-radius: var(--radius);
   }
   .steps li {
     --n: 0 !important;
@@ -3189,10 +3128,10 @@ main > .facilities {
     bottom: auto;
   }
   .hero-photo {
-    border-radius: 32px;
+    border-radius: var(--radius);
   }
   .hero-visual::before {
-    border-radius: 32px;
+    border-radius: var(--radius);
   }
   .hero-chips li:nth-child(1) {
     bottom: -44px;
@@ -3208,7 +3147,7 @@ main > .facilities {
   }
   main > .mid-form {
     margin: 10px;
-    border-radius: 34px;
+    border-radius: var(--radius);
   }
   .mid-form .container {
     padding: 0 14px;
@@ -3254,7 +3193,7 @@ main > .facilities {
   }
   .footer-panel {
     padding: 30px 22px 28px;
-    border-radius: 34px;
+    border-radius: var(--radius);
   }
 
   .closing {
@@ -3279,7 +3218,18 @@ main > .facilities {
   }
 }
 
-/* Small phones: keep the logo, call icon and button on one line */
+/* Phones: the header button takes two lines, so the logo and button fit side by side */
+@media (max-width: 560px) {
+  .site-header .btn {
+    padding: 8px 16px;
+    font-size: 0.86rem;
+    line-height: 1.3;
+    white-space: normal;
+    width: min-content;
+  }
+}
+
+/* Small phones: a slightly smaller logo */
 @media (max-width: 400px) {
   .site-header {
     gap: 7px;
@@ -3287,19 +3237,6 @@ main > .facilities {
   }
   .logo img {
     height: 39px;
-  }
-  .header-phone .icon {
-    width: 34px;
-    height: 34px;
-  }
-
-  .header-phone {
-    width: 42px;
-    height: 42px;
-  }
-  .site-header .btn {
-    padding: 10px 12px;
-    font-size: 0.84rem;
   }
 }
 

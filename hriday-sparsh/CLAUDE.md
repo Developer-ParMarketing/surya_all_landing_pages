@@ -17,7 +17,7 @@ Main goal: visitors fill in the enquiry form.
 ## Current design
 Light, photo-led hospital page. Moderate heading sizes, compact spacing (`--section-space`). White page with gold as the lead colour. The user rejected abstract hero art (a wireframe heart, then a sun ring with lines), so keep real photography in the hero.
 
-- Floating white header with scroll progress line, emergency number and Contact Us
+- Floating white header with scroll progress line and the button (no phone number, client request)
 1. Hero: white with a gold glow; message left, tall rounded photo with a gold outline and 2 floating labels in the middle, form right, details strip below. The photo is hidden from 961px to 1180px and moves below the form on smaller screens
 2. About: photo left; a conversation (`.talk`) right, with the 3 questions as visitor speech bubbles and the cardiac team reply
 3. Services: three matching heart test cards (ECG, 2D echo, TMT), each an ivory `.test-screen` with a fine grid and a gold line drawing, then `.test-text`; then 2 cards side by side (Angioplasty, TAVI): title and text on top, `.stage` screen below. They stack only on phones (700px and below). The 3 steps play in a 14s CSS loop (`.play-*` classes, gold = body, black = device). The pause button is a checkbox read with `:has()`. People who prefer reduced motion see the finished state
@@ -28,7 +28,7 @@ Light, photo-led hospital page. Moderate heading sizes, compact spacing (`--sect
 8. First visit: one white panel with 3 line drawings (phone, calendar, heart with stethoscope) joined by one continuous line that draws itself on scroll
 9. FAQs: open on click; the emergency answer always stays visible
 10. Closing form: white glass panel over a gold glow
-11. Footer: ivory panel with golden brush wave, heading, round "Contact Us" button with rotating text, 4 columns; disclaimer and copyright below
+11. Footer: ivory panel with golden brush wave, closing form, 4 columns; disclaimer and copyright below
 
 ## Animation rules
 - CSS only, no JavaScript: `animation-timeline: view()` inside `@supports` (section 6 of `style.css`). Browsers without support show the finished page.
@@ -59,7 +59,7 @@ Reference site used earlier: https://surya-fertility.vercel.app/. Do not copy "2
 ## Content rules (from the content writer's NMC check)
 - No superlatives, rankings, success rates, testimonials, offers, "24/7" or fear-led copy.
 - Doctors in directory format only.
-- Button text is only: Get Information, Contact Us, View OPD Timings.
+- Every button says "Request a consultation" (client request). Links go to the banner form, `#enquiry-form`.
 - Show NABH only with certificate number and validity.
 
 ## Waiting for confirmation (never invent these)
@@ -84,3 +84,6 @@ Replace every `[TBC]`, `[Consent wording to be confirmed]` and `TODO` before goi
 - About photo: `images/doctor-listening.webp`, because the section is about listening. Family section: an open patient file (`.file`). The case number is crossed out by a heartbeat, and a photo (`.family-art`) is clipped to the page. It is `family-consultation.webp`; a spare drawn portrait is saved as `images/family-portrait.svg`. The golden heart is used only in the footer panel. Never use the same photo twice.
 - Doctor cards: bold designation, bulleted qualifications, then the OPD schedule (`.opd`). To change timings, edit the words, the `is-open` days and `--from` / `--to` (24-hour clock, between 8 and 18).
 - Spacing is compact on purpose (client request): `--section-space` is half the gap between sections. Fill a half-empty card by changing its layout, not by adding height. Facilities: photo with two slim cards beside it. Between 701 and 1080px the third doctor card runs the full width.
+- One button style, `.btn`, everywhere. In forms it is as wide as the fields; in the header on phones it takes two lines.
+- One corner radius, `--radius` (20px), for cards, photos, fields and buttons. Exceptions: circles, the designer's icon tiles, the small tail corner of speech bubbles, and the folder's tab corner.
+- The Our Doctors section has no button (client request).
