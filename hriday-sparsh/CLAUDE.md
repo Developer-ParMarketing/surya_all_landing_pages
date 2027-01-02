@@ -20,7 +20,7 @@ Light, photo-led hospital page. Moderate heading sizes, compact spacing (`--sect
 - Floating white header with scroll progress line and the button (no phone number, client request)
 1. Hero: white with a gold glow; message left, tall rounded photo with a gold outline and 2 floating labels in the middle, form right, details strip below. The photo is hidden from 961px to 1180px and moves below the form on smaller screens
 2. About: photo left; a conversation (`.talk`) right, with the 3 questions as visitor speech bubbles and the cardiac team reply
-3. Services: three matching heart test cards (ECG, 2D echo, TMT), each an ivory `.test-screen` with a fine grid and a gold line drawing, then `.test-text`; then 2 cards side by side (Angioplasty, TAVI): title and text on top, `.stage` screen below. They stack only on phones (700px and below). The 3 steps play in a 14s CSS loop (`.play-*` classes, gold = body, black = device). The pause button is a checkbox read with `:has()`. People who prefer reduced motion see the finished state
+3. Services: three matching heart test cards (ECG, 2D echo, TMT), each an ivory `.test-screen` with a fine grid and a gold line drawing, then `.test-text`; then 2 cards side by side (Angioplasty, TAVI): title and text on top, `.stage` screen below. They stack only on phones (700px and below). The 3 steps play in a 14s CSS loop (`.play-*` classes, pale gold = body, gold lines = device). The pause button is a checkbox read with `:has()`. People who prefer reduced motion see the finished state
 4. Family: heading and 3 points left, photo right opens up on scroll
 5. Mid-page form: ivory panel with golden brush wave and gold ECG line, white form card
 6. Doctors: 3 rounded cards with circular photo, corner circle, reg. no. pill and a bottom bar that grows on hover
@@ -44,10 +44,9 @@ Reference site used earlier: https://surya-fertility.vercel.app/. Do not copy "2
 
 ## Colour system
 - White `#FFFFFF`: background of every section and card.
-- Gold `#B8860B`: the main design colour. Buttons, step numbers, headline accent, thin borders, soft glows. Button text on gold is white, as the client asked (contrast 3.25:1, so keep it semibold and never smaller than now). All text on gold is white.
-- Bronze `#AE7C45` (`--bronze`): icon tiles only. It is the designer's icon colour and matches the logo. Tiles have a soft top light, a thin frame (`--frame` is the gap) and a faint shadow; keep them quiet and small.
-- Black `#1B1B1B`: text, button hover, and the device lines in the procedure drawings. There are no dark areas on the page; the client rejected them.
-- Maroon `#8B1538`: only the ECG line in the banner label.
+- Gold `#B8860B` (`--gold`): the only design colour (client request). Icon tiles, drawings, heartbeat lines, brand ring and waves, bullets, buttons, step numbers, headline accent, thin borders, soft glows. Button text on gold is white, as the client asked (contrast 3.25:1, so keep it semibold and never smaller than now). All text on gold is white.
+- Icon tiles are flat gold with a thin frame (`--frame` is the gap) and a faint shadow. Button hover stays gold: it lifts and the glow grows. The logo and photos keep their own colours.
+- Black `#1B1B1B`: text only. There are no dark areas on the page; the client rejected them.
 - Ivory `--ivory`: only the mid-page form and footer panels, with the brand wave (`.brand-wave`). The client rejected black panels with blurry gradients. Softer shades are the brand gold with transparency (`--gold-soft`, `--gold-line`).
 - Glow: blurred gold circles in `section::before`, low opacity. Glass: `--glass` with `backdrop-filter`, used on forms, hero labels, facility cards and the closing panel.
 
@@ -63,10 +62,10 @@ Reference site used earlier: https://surya-fertility.vercel.app/. Do not copy "2
 - Show NABH only with certificate number and validity.
 
 ## Waiting for confirmation (never invent these)
-- Registration numbers of Dr. Mehta and Dr. Siodia; overall OPD timings (banner strip and footer)
-- The section is titled "Our Doctors" because Dr. Shivpuri is a pediatrician. If all three are cardiologists, change it back to "Our Cardiologists" (heading, menu, footer)
+- Registration numbers of Dr. Mehta, Dr. Siodia and Dr. Choksi
+- Cardiologists: Dr. Haresh Mehta, Dr. Kayan Siodia, Dr. Nishit Choksi. The menu says "Cardiologists" (short, so it stays on one line)
 - Cath lab, cardiac ICU and NABH details; full list of procedures
-- Cardiac enquiry number, general OPD timings, Clinical Establishment Registration No.
+- Cardiac enquiry number, Clinical Establishment Registration No.
 - Consent wording and privacy policy link
 - Photos
 - Where form entries are sent (forms currently use `action="#"` and send nothing useful)
@@ -86,4 +85,6 @@ Replace every `[TBC]`, `[Consent wording to be confirmed]` and `TODO` before goi
 - Spacing is compact on purpose (client request): `--section-space` is half the gap between sections. Fill a half-empty card by changing its layout, not by adding height. Facilities: photo with two slim cards beside it. Between 701 and 1080px the third doctor card runs the full width.
 - One button style, `.btn`, everywhere. In forms it is as wide as the fields; in the header on phones it takes two lines.
 - One corner radius, `--radius` (20px), for cards, photos, fields and buttons. Exceptions: circles, the designer's icon tiles, the small tail corner of speech bubbles, and the folder's tab corner.
-- The Our Doctors section has no button (client request).
+- The Our Cardiologists section has no button (client request).
+- Signature detail, from the brand ring and pulse: banner bullets are an open ring with a heartbeat tick; qualification bullets are one small heartbeat. Buttons stay plain gold (client request). The bullets are SVGs inside style.css, so their gold is written there as %23b8860b.
+- General OPD timings: Monday to Saturday, 9 am to 5 pm (banner strip and footer).
