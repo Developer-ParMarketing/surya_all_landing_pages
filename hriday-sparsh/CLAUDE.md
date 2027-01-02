@@ -63,7 +63,8 @@ Reference site used earlier: https://surya-fertility.vercel.app/. Do not copy "2
 - Show NABH only with certificate number and validity.
 
 ## Waiting for confirmation (never invent these)
-- Doctors' designations, qualifications, reg. nos. and OPD timings; spelling of Dr. Siodia's name
+- Registration numbers of Dr. Mehta and Dr. Siodia; overall OPD timings (banner strip and footer)
+- The section is titled "Our Doctors" because Dr. Shivpuri is a pediatrician. If all three are cardiologists, change it back to "Our Cardiologists" (heading, menu, footer)
 - Cath lab, cardiac ICU and NABH details; full list of procedures
 - Cardiac enquiry number, general OPD timings, Clinical Establishment Registration No.
 - Consent wording and privacy policy link
@@ -81,3 +82,5 @@ Replace every `[TBC]`, `[Consent wording to be confirmed]` and `TODO` before goi
 - The closing form is the top part of the footer panel. The round Contact Us button is gone.
 - Copy is short: one idea per line, a small title above each step.
 - About photo: `images/doctor-listening.webp`, because the section is about listening. Family section: an open patient file (`.file`). The case number is crossed out by a heartbeat, and a photo (`.family-art`) is clipped to the page. It is `family-consultation.webp`; a spare drawn portrait is saved as `images/family-portrait.svg`. The golden heart is used only in the footer panel. Never use the same photo twice.
+- Doctor cards: bold designation, bulleted qualifications, then the OPD schedule (`.opd`). To change timings, edit the words, the `is-open` days and `--from` / `--to` (24-hour clock, between 8 and 18).
+- Spacing is compact on purpose (client request): `--section-space` is half the gap between sections. Fill a half-empty card by changing its layout, not by adding height. Facilities: photo with two slim cards beside it. Between 701 and 1080px the third doctor card runs the full width.
